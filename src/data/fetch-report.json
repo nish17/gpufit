@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T08:02:08.034806+00:00",
+  "generatedAt": "2026-11-28T20:17:03.012919+00:00",
   "modelCount": 136,
   "withRealQuants": 134,
   "attempts": 380,
-  "candidateCount": 505,
+  "candidateCount": 507,
   "newRepoIds": [
-    "ukisai/Swift-Qwen3.8-27B-GGUF",
-    "tencent/Hy-MT2-1.8B-GGUF"
+    "peculiar-ragdoll/Tiel-Coder-35B-A3B-GGUF",
+    "unsloth/LFM2.5-VL-3B-GGUF"
   ],
   "errorCount": 0,
   "errors": [],
