@@ -1,13 +1,10 @@
 {
-  "generatedAt": "2026-11-28T20:17:03.012919+00:00",
-  "modelCount": 136,
-  "withRealQuants": 134,
+  "generatedAt": "2026-11-29T07:40:37.301799+00:00",
+  "modelCount": 128,
+  "withRealQuants": 126,
   "attempts": 380,
-  "candidateCount": 507,
-  "newRepoIds": [
-    "peculiar-ragdoll/Tiel-Coder-35B-A3B-GGUF",
-    "unsloth/LFM2.5-VL-3B-GGUF"
-  ],
+  "candidateCount": 508,
+  "newRepoIds": [],
   "errorCount": 0,
   "errors": [],
   "hfTokenUsed": false,
