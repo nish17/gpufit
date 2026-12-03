@@ -1,18 +1,19 @@
 {
-  "generatedAt": "2026-12-02T02:48:37.594443+00:00",
-  "modelCount": 133,
-  "withRealQuants": 131,
+  "generatedAt": "2026-12-03T07:37:40.512467+00:00",
+  "modelCount": 124,
+  "withRealQuants": 123,
   "attempts": 380,
   "candidateCount": 513,
   "newRepoIds": [
-    "bartowski/stepfun-ai_Step-3.5-Flash-GGUF",
-    "unsloth/granite-4.1-30b-GGUF",
-    "unsloth/DeepSeek-R1-Zero-GGUF"
+    "unsloth/DeepSeek-R1-GGUF-UD",
+    "bartowski/HuggingFaceTB_SmolLM3-3B-GGUF",
+    "unsloth/DeepSeek-R1-0528-GGUF",
+    "unsloth/Qwen3-Coder-480B-A35B-Instruct-1M-GGUF"
   ],
   "errorCount": 0,
   "errors": [],
   "hfTokenUsed": false,
-  "ollamaLibraryCount": 272,
+  "ollamaLibraryCount": 274,
   "sources": [
     "https://huggingface.co/docs/hub/api",
     "https://ollama.com/library"
