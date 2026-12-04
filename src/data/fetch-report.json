@@ -1,19 +1,23 @@
 {
-  "generatedAt": "2026-12-03T07:37:40.512467+00:00",
-  "modelCount": 124,
-  "withRealQuants": 123,
+  "generatedAt": "2026-12-04T08:11:53.425159+00:00",
+  "modelCount": 129,
+  "withRealQuants": 128,
   "attempts": 380,
-  "candidateCount": 513,
+  "candidateCount": 502,
   "newRepoIds": [
-    "unsloth/DeepSeek-R1-GGUF-UD",
-    "bartowski/HuggingFaceTB_SmolLM3-3B-GGUF",
-    "unsloth/DeepSeek-R1-0528-GGUF",
-    "unsloth/Qwen3-Coder-480B-A35B-Instruct-1M-GGUF"
+    "empero-ai/Qwen3.8-4B-Distill-GGUF",
+    "empero-ai/Qwen3.8-9B-Distill-GGUF",
+    "empero-ai/Qwen3.8-2B-Distill-GGUF",
+    "jialinyyzz/humanizer",
+    "unsloth/DeepSeek-V3.1-Terminus-GGUF",
+    "bartowski/Codestral-22B-v0.1-GGUF",
+    "unsloth/GLM-4.6-GGUF",
+    "unsloth/SmolLM3-3B-GGUF"
   ],
   "errorCount": 0,
   "errors": [],
   "hfTokenUsed": false,
-  "ollamaLibraryCount": 274,
+  "ollamaLibraryCount": 278,
   "sources": [
     "https://huggingface.co/docs/hub/api",
     "https://ollama.com/library"
