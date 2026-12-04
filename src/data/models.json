@@ -21,7 +21,7 @@
     "createdAt": "2026-08-13T08:28:40.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 8726975,
-    "likes": 6118,
+    "likes": 6120,
     "weightsEstimated": false,
     "arch": {
       "layers": 64,
@@ -371,7 +371,7 @@
     "createdAt": "2026-04-01T14:42:29.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 5271584,
-    "likes": 1345,
+    "likes": 1352,
     "weightsEstimated": false,
     "arch": {
       "layers": 30,
@@ -553,7 +553,7 @@
     "createdAt": "2026-05-11T12:57:12.000Z",
     "firstSeen": "2026-10-29",
     "downloads": 3301079,
-    "likes": 1071,
+    "likes": 1072,
     "weightsEstimated": false,
     "arch": {
       "layers": 40,
@@ -742,7 +742,7 @@
     "createdAt": "2026-02-28T14:04:29.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 2706223,
-    "likes": 1140,
+    "likes": 1142,
     "weightsEstimated": false,
     "arch": {
       "layers": 32,
@@ -938,7 +938,7 @@
     "createdAt": "2026-05-29T11:25:59.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 2157184,
-    "likes": 987,
+    "likes": 990,
     "weightsEstimated": false,
     "arch": {
       "layers": 48,
@@ -1127,7 +1127,7 @@
     "createdAt": "2026-03-02T05:46:32.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 1704051,
-    "likes": 617,
+    "likes": 619,
     "weightsEstimated": false,
     "arch": {
       "layers": 32,
@@ -2028,7 +2028,7 @@
     "createdAt": "2026-08-31T23:57:36.000Z",
     "firstSeen": "2026-10-18",
     "downloads": 1054904,
-    "likes": 425,
+    "likes": 426,
     "weightsEstimated": true,
     "arch": {
       "layers": 40,
@@ -2299,7 +2299,7 @@
     "createdAt": "2026-10-19T09:49:37.000Z",
     "firstSeen": "2026-11-20",
     "downloads": 966709,
-    "likes": 324,
+    "likes": 325,
     "weightsEstimated": false,
     "arch": {
       "layers": 36,
@@ -2663,7 +2663,7 @@
     "createdAt": "2026-04-01T14:42:04.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 797720,
-    "likes": 706,
+    "likes": 707,
     "weightsEstimated": false,
     "arch": {
       "layers": 42,
@@ -2984,7 +2984,7 @@
     "createdAt": "2026-10-13T14:19:48.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 700115,
-    "likes": 132,
+    "likes": 133,
     "weightsEstimated": false,
     "arch": {
       "layers": 40,
@@ -3293,7 +3293,7 @@
     "createdAt": "2026-10-23T09:47:55.000Z",
     "firstSeen": "2026-10-23",
     "downloads": 646318,
-    "likes": 241,
+    "likes": 243,
     "weightsEstimated": false,
     "arch": {
       "layers": 42,
@@ -3397,7 +3397,7 @@
     "createdAt": "2025-08-05T17:12:17.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 595661,
-    "likes": 930,
+    "likes": 931,
     "weightsEstimated": false,
     "arch": {
       "layers": 24,
@@ -3600,7 +3600,7 @@
     "createdAt": "2026-04-01T14:40:18.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 561565,
-    "likes": 694,
+    "likes": 695,
     "weightsEstimated": false,
     "arch": {
       "layers": 60,
@@ -3794,7 +3794,7 @@
     ],
     "createdAt": "2024-09-17T16:03:26.000Z",
     "firstSeen": "2026-10-17",
-    "downloads": 560725,
+    "downloads": 542582,
     "likes": 83,
     "weightsEstimated": false,
     "arch": {
@@ -4125,7 +4125,7 @@
     "createdAt": "2026-09-11T05:00:16.000Z",
     "firstSeen": "2026-12-04",
     "downloads": 500815,
-    "likes": 1665,
+    "likes": 1667,
     "weightsEstimated": false,
     "arch": {
       "layers": 48,
@@ -4987,6 +4987,343 @@
     "downloadRank": 33
   },
   {
+    "id": "tencent/Hy-MT2-1.8B-GGUF",
+    "slug": "hy-mt2-1-8b",
+    "name": "Hy MT2 1.8B",
+    "author": "tencent",
+    "baseModel": "tencent/Hy-MT2-1.8B",
+    "dedupeKey": "tencent/hy-mt2-1.8b",
+    "paramsB": 1.791,
+    "activeParamsB": null,
+    "activeParamsEstimated": false,
+    "moe": false,
+    "architecture": "hunyuan-dense",
+    "license": "apache-2.0",
+    "contextLength": 262144,
+    "vision": false,
+    "useCases": [
+      "small",
+      "chat"
+    ],
+    "createdAt": "2026-05-20T06:21:18.000Z",
+    "firstSeen": "2026-12-04",
+    "downloads": 432311,
+    "likes": 265,
+    "weightsEstimated": false,
+    "arch": {
+      "layers": 32,
+      "kvHeads": 4,
+      "headDim": 128,
+      "fullAttentionLayers": 32,
+      "slidingLayers": 0,
+      "slidingWindow": null,
+      "linearLayers": 0,
+      "linearStateBytes": 0,
+      "linearStateApproximate": false,
+      "attention": "gqa",
+      "mlaBytesPerLayer": null,
+      "experts": null,
+      "expertsPerTok": null
+    },
+    "quants": [
+      {
+        "id": "Q8_0",
+        "bytes": 1908528192,
+        "estimated": false,
+        "quality": 84,
+        "bpw": 8.5
+      },
+      {
+        "id": "Q6_K",
+        "bytes": 1474785120,
+        "estimated": false,
+        "quality": 72,
+        "bpw": 6.56
+      },
+      {
+        "id": "Q4_K_M",
+        "bytes": 1133080448,
+        "estimated": false,
+        "quality": 52,
+        "bpw": 4.85
+      }
+    ],
+    "ollama": null,
+    "description": "Hy MT2 1.8B is a 1.79B dense hunyuan-dense model from tencent. Configured context length is 262,144 tokens. License: apache-2.0. Quant sizes are the GGUF file bytes published on Hugging Face when a file exists.",
+    "sources": {
+      "gguf": "https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF",
+      "config": "https://huggingface.co/tencent/Hy-MT2-1.8B"
+    },
+    "downloadRank": 34
+  },
+  {
+    "id": "LiquidAI/LFM3-Omni-2B-GGUF",
+    "slug": "lfm3-omni-2b",
+    "name": "LFM3 Omni 2B",
+    "author": "liquidai",
+    "baseModel": "LiquidAI/LFM3-Omni-2B",
+    "dedupeKey": "liquidai/lfm3-omni-2b",
+    "paramsB": 1.729,
+    "activeParamsB": null,
+    "activeParamsEstimated": false,
+    "moe": false,
+    "architecture": "lfm3",
+    "license": "other",
+    "contextLength": 128000,
+    "vision": true,
+    "useCases": [
+      "vision",
+      "small",
+      "chat"
+    ],
+    "createdAt": "2026-10-27T00:29:25.000Z",
+    "firstSeen": "2026-12-04",
+    "downloads": 431654,
+    "likes": 212,
+    "weightsEstimated": false,
+    "arch": {
+      "layers": 24,
+      "kvHeads": 4,
+      "headDim": 128,
+      "fullAttentionLayers": 19,
+      "slidingLayers": 5,
+      "slidingWindow": 256,
+      "linearLayers": 0,
+      "linearStateBytes": 0,
+      "linearStateApproximate": false,
+      "attention": "hybrid",
+      "mlaBytesPerLayer": null,
+      "experts": null,
+      "expertsPerTok": null
+    },
+    "quants": [
+      {
+        "id": "BF16",
+        "bytes": 3466628608,
+        "estimated": false,
+        "quality": 98,
+        "bpw": 16.0
+      },
+      {
+        "id": "F16",
+        "bytes": 3466628608,
+        "estimated": false,
+        "quality": 96,
+        "bpw": 16.0
+      },
+      {
+        "id": "Q8_0",
+        "bytes": 1846240768,
+        "estimated": false,
+        "quality": 84,
+        "bpw": 8.5
+      },
+      {
+        "id": "Q4_K_M",
+        "bytes": 1099630080,
+        "estimated": false,
+        "quality": 52,
+        "bpw": 4.85
+      },
+      {
+        "id": "Q4_0",
+        "bytes": 1049617920,
+        "estimated": false,
+        "quality": 40,
+        "bpw": 4.5
+      }
+    ],
+    "ollama": "lfm3",
+    "description": "LFM3 Omni 2B is a 1.73B dense lfm3 model from liquidai. Configured context length is 128,000 tokens. License: other. Quant sizes are the GGUF file bytes published on Hugging Face when a file exists.",
+    "sources": {
+      "gguf": "https://huggingface.co/LiquidAI/LFM3-Omni-2B-GGUF",
+      "config": "https://huggingface.co/LiquidAI/LFM3-Omni-2B"
+    },
+    "downloadRank": 35
+  },
+  {
+    "id": "ukisai/Swift-Qwen3.8-27B-GGUF",
+    "slug": "swift-qwen3-8-27b",
+    "name": "Swift Qwen3.8 27B",
+    "author": "ukisai",
+    "baseModel": "ukisai/Swift-Qwen3.8-27b",
+    "dedupeKey": "ukisai/swift-qwen3.8-27b",
+    "paramsB": 27.321,
+    "activeParamsB": null,
+    "activeParamsEstimated": false,
+    "moe": false,
+    "architecture": "qwen35",
+    "license": "other",
+    "contextLength": 262144,
+    "vision": true,
+    "useCases": [
+      "vision",
+      "chat"
+    ],
+    "createdAt": "2026-09-11T14:58:56.000Z",
+    "firstSeen": "2026-12-04",
+    "downloads": 421906,
+    "likes": 450,
+    "weightsEstimated": false,
+    "arch": {
+      "layers": 64,
+      "kvHeads": 4,
+      "headDim": 256,
+      "fullAttentionLayers": 16,
+      "slidingLayers": 0,
+      "slidingWindow": null,
+      "linearLayers": 48,
+      "linearStateBytes": 75497472,
+      "linearStateApproximate": false,
+      "attention": "hybrid",
+      "mlaBytesPerLayer": null,
+      "experts": null,
+      "expertsPerTok": null
+    },
+    "quants": [
+      {
+        "id": "F16",
+        "bytes": 54657734400,
+        "estimated": false,
+        "quality": 96,
+        "bpw": 16.0
+      },
+      {
+        "id": "Q8_0",
+        "bytes": 29116389280,
+        "estimated": false,
+        "quality": 84,
+        "bpw": 8.5
+      },
+      {
+        "id": "Q6_K",
+        "bytes": 22884407456,
+        "estimated": false,
+        "quality": 72,
+        "bpw": 6.56
+      },
+      {
+        "id": "Q5_K_M",
+        "bytes": 20199745696,
+        "estimated": false,
+        "quality": 64,
+        "bpw": 5.7
+      },
+      {
+        "id": "Q5_K_S",
+        "bytes": 19779250272,
+        "estimated": false,
+        "quality": 60,
+        "bpw": 5.5
+      },
+      {
+        "id": "Q4_K_M",
+        "bytes": 18024380576,
+        "estimated": false,
+        "quality": 52,
+        "bpw": 4.85
+      },
+      {
+        "id": "Q4_K_S",
+        "bytes": 16575850592,
+        "estimated": false,
+        "quality": 47,
+        "bpw": 4.6
+      },
+      {
+        "id": "IQ4_NL",
+        "bytes": 17654736992,
+        "estimated": false,
+        "quality": 46,
+        "bpw": 4.5
+      },
+      {
+        "id": "IQ4_XS",
+        "bytes": 15688288352,
+        "estimated": false,
+        "quality": 44,
+        "bpw": 4.25
+      },
+      {
+        "id": "Q4_1",
+        "bytes": 17529563232,
+        "estimated": false,
+        "quality": 42,
+        "bpw": 5.0
+      },
+      {
+        "id": "Q4_0",
+        "bytes": 15972755552,
+        "estimated": false,
+        "quality": 40,
+        "bpw": 4.5
+      },
+      {
+        "id": "Q3_K_L",
+        "bytes": 14335154272,
+        "estimated": false,
+        "quality": 38,
+        "bpw": 4.27
+      },
+      {
+        "id": "Q3_K_M",
+        "bytes": 13616388192,
+        "estimated": false,
+        "quality": 34,
+        "bpw": 3.9
+      },
+      {
+        "id": "IQ3_M",
+        "bytes": 15072966752,
+        "estimated": false,
+        "quality": 33,
+        "bpw": 3.7
+      },
+      {
+        "id": "Q3_K_S",
+        "bytes": 12952221792,
+        "estimated": false,
+        "quality": 28,
+        "bpw": 3.5
+      },
+      {
+        "id": "IQ3_XXS",
+        "bytes": 12532504672,
+        "estimated": false,
+        "quality": 24,
+        "bpw": 3.3
+      },
+      {
+        "id": "Q2_K",
+        "bytes": 11033880672,
+        "estimated": false,
+        "quality": 20,
+        "bpw": 3.35
+      },
+      {
+        "id": "IQ2_S",
+        "bytes": 9896380512,
+        "estimated": false,
+        "quality": 14,
+        "bpw": 2.6
+      },
+      {
+        "id": "IQ2_XXS",
+        "bytes": 9093605472,
+        "estimated": false,
+        "quality": 12,
+        "bpw": 2.2
+      }
+    ],
+    "ollama": null,
+    "description": "Swift Qwen3.8 27B is a 27.3B dense qwen35 model from ukisai. Configured context length is 262,144 tokens. License: other. Quant sizes are the GGUF file bytes published on Hugging Face when a file exists.",
+    "sources": {
+      "gguf": "https://huggingface.co/ukisai/Swift-Qwen3.8-27B-GGUF",
+      "config": "https://huggingface.co/ukisai/Swift-Qwen3.8-27b"
+    },
+    "downloadRank": 36
+  },
+  {
     "id": "unsloth/GLM-5.3-GGUF",
     "slug": "glm-5-3",
     "name": "GLM 5.3",
@@ -5109,7 +5446,7 @@
       "gguf": "https://huggingface.co/unsloth/GLM-5.3-GGUF",
       "config": "https://huggingface.co/zai-org/GLM-5.3"
     },
-    "downloadRank": 34
+    "downloadRank": 37
   },
   {
     "id": "unsloth/Qwen3-0.6B-GGUF",
@@ -5133,7 +5470,7 @@
     "createdAt": "2025-04-28T10:24:13.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 303730,
-    "likes": 149,
+    "likes": 150,
     "weightsEstimated": false,
     "arch": {
       "layers": 28,
@@ -5326,7 +5663,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-0.6B-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-0.6B"
     },
-    "downloadRank": 35
+    "downloadRank": 38
   },
   {
     "id": "bartowski/Qwen2.5-7B-Instruct-GGUF",
@@ -5348,7 +5685,7 @@
     ],
     "createdAt": "2024-09-16T14:13:33.000Z",
     "firstSeen": "2026-10-17",
-    "downloads": 301687,
+    "downloads": 302125,
     "likes": 93,
     "weightsEstimated": false,
     "arch": {
@@ -5472,7 +5809,7 @@
       "gguf": "https://huggingface.co/bartowski/Qwen2.5-7B-Instruct-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct"
     },
-    "downloadRank": 36
+    "downloadRank": 39
   },
   {
     "id": "unsloth/Qwen3.6-27B-GGUF",
@@ -5496,7 +5833,7 @@
     "createdAt": "2026-04-22T05:43:37.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 299980,
-    "likes": 973,
+    "likes": 975,
     "weightsEstimated": false,
     "arch": {
       "layers": 64,
@@ -5668,7 +6005,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3.6-27B-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3.6-27B"
     },
-    "downloadRank": 37
+    "downloadRank": 40
   },
   {
     "id": "unsloth/Qwen2.5-VL-7B-Instruct-GGUF",
@@ -5885,7 +6222,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen2.5-VL-7B-Instruct-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct"
     },
-    "downloadRank": 38
+    "downloadRank": 41
   },
   {
     "id": "unsloth/GLM-4.7-Flash-GGUF",
@@ -6101,7 +6438,7 @@
       "gguf": "https://huggingface.co/unsloth/GLM-4.7-Flash-GGUF",
       "config": "https://huggingface.co/zai-org/GLM-4.7-Flash"
     },
-    "downloadRank": 39
+    "downloadRank": 42
   },
   {
     "id": "unsloth/Qwen3-30B-A3B-Instruct-2507-GGUF",
@@ -6317,7 +6654,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-30B-A3B-Instruct-2507-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507"
     },
-    "downloadRank": 40
+    "downloadRank": 43
   },
   {
     "id": "unsloth/Qwen3-Coder-Next-GGUF",
@@ -6582,7 +6919,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-Coder-Next-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-Coder-Next"
     },
-    "downloadRank": 41
+    "downloadRank": 44
   },
   {
     "id": "unsloth/Qwen3-Next-80B-A3B-Instruct-GGUF",
@@ -6798,7 +7135,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-Next-80B-A3B-Instruct-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct"
     },
-    "downloadRank": 42
+    "downloadRank": 45
   },
   {
     "id": "unsloth/Qwen3-8B-GGUF",
@@ -7007,7 +7344,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-8B-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-8B"
     },
-    "downloadRank": 43
+    "downloadRank": 46
   },
   {
     "id": "unsloth/gemma-3-4b-it-GGUF",
@@ -7225,7 +7562,7 @@
       "gguf": "https://huggingface.co/unsloth/gemma-3-4b-it-GGUF",
       "config": "https://huggingface.co/unsloth/gemma-3-4b-it-GGUF"
     },
-    "downloadRank": 44
+    "downloadRank": 47
   },
   {
     "id": "unsloth/Qwen3-VL-8B-Instruct-GGUF",
@@ -7442,7 +7779,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-VL-8B-Instruct-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct"
     },
-    "downloadRank": 45
+    "downloadRank": 48
   },
   {
     "id": "unsloth/DeepSeek-R1-GGUF-UD",
@@ -7623,7 +7960,7 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-R1-GGUF-UD",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-R1"
     },
-    "downloadRank": 46
+    "downloadRank": 49
   },
   {
     "id": "unsloth/DeepSeek-R1-Distill-Qwen-1.5B-GGUF",
@@ -7777,7 +8114,7 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-1.5B-GGUF",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B"
     },
-    "downloadRank": 47
+    "downloadRank": 50
   },
   {
     "id": "unsloth/Qwen3-VL-4B-Instruct-GGUF",
@@ -7994,7 +8331,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-VL-4B-Instruct-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct"
     },
-    "downloadRank": 48
+    "downloadRank": 51
   },
   {
     "id": "unsloth/Devstral-Small-2-24B-Instruct-2512-GGUF",
@@ -8211,7 +8548,7 @@
       "gguf": "https://huggingface.co/unsloth/Devstral-Small-2-24B-Instruct-2512-GGUF",
       "config": "https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512"
     },
-    "downloadRank": 49
+    "downloadRank": 52
   },
   {
     "id": "bartowski/Qwen2.5-14B-Instruct-GGUF",
@@ -8233,7 +8570,7 @@
     ],
     "createdAt": "2024-09-17T19:29:04.000Z",
     "firstSeen": "2026-10-17",
-    "downloads": 159060,
+    "downloads": 158541,
     "likes": 78,
     "weightsEstimated": false,
     "arch": {
@@ -8357,7 +8694,7 @@
       "gguf": "https://huggingface.co/bartowski/Qwen2.5-14B-Instruct-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen2.5-14B-Instruct"
     },
-    "downloadRank": 50
+    "downloadRank": 53
   },
   {
     "id": "unsloth/GLM-4.5-Air-GGUF",
@@ -8573,7 +8910,7 @@
       "gguf": "https://huggingface.co/unsloth/GLM-4.5-Air-GGUF",
       "config": "https://huggingface.co/zai-org/GLM-4.5-Air"
     },
-    "downloadRank": 51
+    "downloadRank": 54
   },
   {
     "id": "unsloth/gpt-oss-120b-GGUF",
@@ -8684,7 +9021,7 @@
       "gguf": "https://huggingface.co/unsloth/gpt-oss-120b-GGUF",
       "config": "https://huggingface.co/openai/gpt-oss-120b"
     },
-    "downloadRank": 52
+    "downloadRank": 55
   },
   {
     "id": "unsloth/DeepSeek-V4-Flash-0731-GGUF",
@@ -8809,7 +9146,7 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-V4-Flash-0731-GGUF",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731"
     },
-    "downloadRank": 53
+    "downloadRank": 56
   },
   {
     "id": "unsloth/Qwen3-VL-2B-Instruct-GGUF",
@@ -9027,7 +9364,301 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-VL-2B-Instruct-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct"
     },
-    "downloadRank": 54
+    "downloadRank": 57
+  },
+  {
+    "id": "unsloth/Qwen3.5-122B-A10B-GGUF",
+    "slug": "qwen3-5-122b-a10b",
+    "name": "Qwen3.5 122B A10B",
+    "author": "unsloth",
+    "baseModel": "Qwen/Qwen3.5-122B-A10B",
+    "dedupeKey": "qwen/qwen3.5-122b-a10b",
+    "paramsB": 122.112,
+    "activeParamsB": 10.0,
+    "activeParamsEstimated": false,
+    "moe": true,
+    "architecture": "qwen35moe",
+    "license": "apache-2.0",
+    "contextLength": 262144,
+    "vision": true,
+    "useCases": [
+      "vision",
+      "chat"
+    ],
+    "createdAt": "2026-02-24T14:49:45.000Z",
+    "firstSeen": "2026-11-05",
+    "downloads": 114472,
+    "likes": 309,
+    "weightsEstimated": false,
+    "arch": {
+      "layers": 48,
+      "kvHeads": 2,
+      "headDim": 256,
+      "fullAttentionLayers": 12,
+      "slidingLayers": 0,
+      "slidingWindow": null,
+      "linearLayers": 36,
+      "linearStateBytes": 75497472,
+      "linearStateApproximate": false,
+      "attention": "hybrid",
+      "mlaBytesPerLayer": null,
+      "experts": 256,
+      "expertsPerTok": 8
+    },
+    "quants": [
+      {
+        "id": "BF16",
+        "bytes": 244314011488,
+        "estimated": false,
+        "quality": 98,
+        "bpw": 16.0
+      },
+      {
+        "id": "UD-Q8_K_XL",
+        "bytes": 170838161152,
+        "estimated": false,
+        "quality": 86,
+        "bpw": 8.5
+      },
+      {
+        "id": "Q8_0",
+        "bytes": 129871935104,
+        "estimated": false,
+        "quality": 84,
+        "bpw": 8.5
+      },
+      {
+        "id": "UD-Q6_K_XL",
+        "bytes": 112401249920,
+        "estimated": false,
+        "quality": 77,
+        "bpw": 6.8
+      },
+      {
+        "id": "Q6_K",
+        "bytes": 101009782432,
+        "estimated": false,
+        "quality": 72,
+        "bpw": 6.56
+      },
+      {
+        "id": "UD-Q5_K_XL",
+        "bytes": 91928163840,
+        "estimated": false,
+        "quality": 67,
+        "bpw": 5.8
+      },
+      {
+        "id": "Q5_K_M",
+        "bytes": 91519219200,
+        "estimated": false,
+        "quality": 64,
+        "bpw": 5.7
+      },
+      {
+        "id": "Q5_K_S",
+        "bytes": 86385391136,
+        "estimated": false,
+        "quality": 60,
+        "bpw": 5.5
+      },
+      {
+        "id": "UD-Q4_K_XL",
+        "bytes": 77029996032,
+        "estimated": false,
+        "quality": 55,
+        "bpw": 4.95
+      },
+      {
+        "id": "Q4_K_M",
+        "bytes": 76536964608,
+        "estimated": false,
+        "quality": 52,
+        "bpw": 4.85
+      },
+      {
+        "id": "Q4_K_S",
+        "bytes": 71705126400,
+        "estimated": false,
+        "quality": 47,
+        "bpw": 4.6
+      },
+      {
+        "id": "UD-IQ4_XS",
+        "bytes": 60229510656,
+        "estimated": false,
+        "quality": 46,
+        "bpw": 4.25
+      },
+      {
+        "id": "IQ4_NL",
+        "bytes": 61437470208,
+        "estimated": false,
+        "quality": 46,
+        "bpw": 4.5
+      },
+      {
+        "id": "UD-Q3_K_XL",
+        "bytes": 56970536480,
+        "estimated": false,
+        "quality": 36,
+        "bpw": 3.9
+      },
+      {
+        "id": "Q3_K_M",
+        "bytes": 56420881952,
+        "estimated": false,
+        "quality": 34,
+        "bpw": 3.9
+      },
+      {
+        "id": "UD-IQ3_S",
+        "bytes": 46556959936,
+        "estimated": false,
+        "quality": 32,
+        "bpw": 3.5
+      },
+      {
+        "id": "Q3_K_S",
+        "bytes": 52495013376,
+        "estimated": false,
+        "quality": 28,
+        "bpw": 3.5
+      },
+      {
+        "id": "UD-IQ3_XXS",
+        "bytes": 44745020608,
+        "estimated": false,
+        "quality": 26,
+        "bpw": 3.2
+      },
+      {
+        "id": "UD-Q2_K_XL",
+        "bytes": 41845347520,
+        "estimated": false,
+        "quality": 22,
+        "bpw": 3.35
+      },
+      {
+        "id": "UD-IQ2_XXS",
+        "bytes": 36637668544,
+        "estimated": false,
+        "quality": 13,
+        "bpw": 2.2
+      },
+      {
+        "id": "UD-IQ1_M",
+        "bytes": 34221749440,
+        "estimated": false,
+        "quality": 10,
+        "bpw": 2.0
+      }
+    ],
+    "ollama": "qwen3.5",
+    "description": "Qwen3.5 122B A10B is a 122.1B mixture-of-experts qwen35moe model from unsloth, with about 10.0B parameters active per token. Configured context length is 262,144 tokens. License: apache-2.0. Quant sizes are the GGUF file bytes published on Hugging Face when a file exists.",
+    "sources": {
+      "gguf": "https://huggingface.co/unsloth/Qwen3.5-122B-A10B-GGUF",
+      "config": "https://huggingface.co/Qwen/Qwen3.5-122B-A10B"
+    },
+    "downloadRank": 58
+  },
+  {
+    "id": "unsloth/Phi-4-mini-instruct-GGUF",
+    "slug": "phi-4-mini-instruct",
+    "name": "Phi 4 mini instruct",
+    "author": "unsloth",
+    "baseModel": "microsoft/Phi-4-mini-instruct",
+    "dedupeKey": "microsoft/phi-4-mini-instruct",
+    "paramsB": 3.836,
+    "activeParamsB": null,
+    "activeParamsEstimated": false,
+    "moe": false,
+    "architecture": "phi3",
+    "license": "mit",
+    "contextLength": 131072,
+    "vision": false,
+    "useCases": [
+      "small",
+      "chat"
+    ],
+    "createdAt": "2025-02-28T22:22:06.000Z",
+    "firstSeen": "2026-10-17",
+    "downloads": 114034,
+    "likes": 168,
+    "weightsEstimated": false,
+    "arch": {
+      "layers": 32,
+      "kvHeads": 8,
+      "headDim": 128,
+      "fullAttentionLayers": 32,
+      "slidingLayers": 0,
+      "slidingWindow": null,
+      "linearLayers": 0,
+      "linearStateBytes": 0,
+      "linearStateApproximate": false,
+      "attention": "gqa",
+      "mlaBytesPerLayer": null,
+      "experts": null,
+      "expertsPerTok": null
+    },
+    "quants": [
+      {
+        "id": "BF16",
+        "bytes": 7680694240,
+        "estimated": false,
+        "quality": 98,
+        "bpw": 16.0
+      },
+      {
+        "id": "Q8_0",
+        "bytes": 4084611040,
+        "estimated": false,
+        "quality": 84,
+        "bpw": 8.5
+      },
+      {
+        "id": "Q6_K",
+        "bytes": 3155622880,
+        "estimated": false,
+        "quality": 72,
+        "bpw": 6.56
+      },
+      {
+        "id": "Q5_K_M",
+        "bytes": 2848127968,
+        "estimated": false,
+        "quality": 64,
+        "bpw": 5.7
+      },
+      {
+        "id": "Q4_K_M",
+        "bytes": 2491874272,
+        "estimated": false,
+        "quality": 52,
+        "bpw": 4.85
+      },
+      {
+        "id": "Q3_K_M",
+        "bytes": 2117532640,
+        "estimated": false,
+        "quality": 34,
+        "bpw": 3.9
+      },
+      {
+        "id": "Q2_K",
+        "bytes": 1682635744,
+        "estimated": false,
+        "quality": 20,
+        "bpw": 3.35
+      }
+    ],
+    "ollama": "phi",
+    "description": "Phi 4 mini instruct is a 3.84B dense phi3 model from unsloth. Configured context length is 131,072 tokens. License: mit. Quant sizes are the GGUF file bytes published on Hugging Face when a file exists.",
+    "sources": {
+      "gguf": "https://huggingface.co/unsloth/Phi-4-mini-instruct-GGUF",
+      "config": "https://huggingface.co/microsoft/Phi-4-mini-instruct"
+    },
+    "downloadRank": 59
   },
   {
     "id": "unsloth/Llama-3.2-3B-Instruct-GGUF",
@@ -9050,7 +9681,7 @@
     ],
     "createdAt": "2024-09-25T19:47:33.000Z",
     "firstSeen": "2026-10-17",
-    "downloads": 119786,
+    "downloads": 112612,
     "likes": 93,
     "weightsEstimated": false,
     "arch": {
@@ -9251,301 +9882,7 @@
       "gguf": "https://huggingface.co/unsloth/Llama-3.2-3B-Instruct-GGUF",
       "config": "https://huggingface.co/unsloth/Llama-3.2-3B-Instruct-GGUF"
     },
-    "downloadRank": 55
-  },
-  {
-    "id": "unsloth/Qwen3.5-122B-A10B-GGUF",
-    "slug": "qwen3-5-122b-a10b",
-    "name": "Qwen3.5 122B A10B",
-    "author": "unsloth",
-    "baseModel": "Qwen/Qwen3.5-122B-A10B",
-    "dedupeKey": "qwen/qwen3.5-122b-a10b",
-    "paramsB": 122.112,
-    "activeParamsB": 10.0,
-    "activeParamsEstimated": false,
-    "moe": true,
-    "architecture": "qwen35moe",
-    "license": "apache-2.0",
-    "contextLength": 262144,
-    "vision": true,
-    "useCases": [
-      "vision",
-      "chat"
-    ],
-    "createdAt": "2026-02-24T14:49:45.000Z",
-    "firstSeen": "2026-11-05",
-    "downloads": 114472,
-    "likes": 309,
-    "weightsEstimated": false,
-    "arch": {
-      "layers": 48,
-      "kvHeads": 2,
-      "headDim": 256,
-      "fullAttentionLayers": 12,
-      "slidingLayers": 0,
-      "slidingWindow": null,
-      "linearLayers": 36,
-      "linearStateBytes": 75497472,
-      "linearStateApproximate": false,
-      "attention": "hybrid",
-      "mlaBytesPerLayer": null,
-      "experts": 256,
-      "expertsPerTok": 8
-    },
-    "quants": [
-      {
-        "id": "BF16",
-        "bytes": 244314011488,
-        "estimated": false,
-        "quality": 98,
-        "bpw": 16.0
-      },
-      {
-        "id": "UD-Q8_K_XL",
-        "bytes": 170838161152,
-        "estimated": false,
-        "quality": 86,
-        "bpw": 8.5
-      },
-      {
-        "id": "Q8_0",
-        "bytes": 129871935104,
-        "estimated": false,
-        "quality": 84,
-        "bpw": 8.5
-      },
-      {
-        "id": "UD-Q6_K_XL",
-        "bytes": 112401249920,
-        "estimated": false,
-        "quality": 77,
-        "bpw": 6.8
-      },
-      {
-        "id": "Q6_K",
-        "bytes": 101009782432,
-        "estimated": false,
-        "quality": 72,
-        "bpw": 6.56
-      },
-      {
-        "id": "UD-Q5_K_XL",
-        "bytes": 91928163840,
-        "estimated": false,
-        "quality": 67,
-        "bpw": 5.8
-      },
-      {
-        "id": "Q5_K_M",
-        "bytes": 91519219200,
-        "estimated": false,
-        "quality": 64,
-        "bpw": 5.7
-      },
-      {
-        "id": "Q5_K_S",
-        "bytes": 86385391136,
-        "estimated": false,
-        "quality": 60,
-        "bpw": 5.5
-      },
-      {
-        "id": "UD-Q4_K_XL",
-        "bytes": 77029996032,
-        "estimated": false,
-        "quality": 55,
-        "bpw": 4.95
-      },
-      {
-        "id": "Q4_K_M",
-        "bytes": 76536964608,
-        "estimated": false,
-        "quality": 52,
-        "bpw": 4.85
-      },
-      {
-        "id": "Q4_K_S",
-        "bytes": 71705126400,
-        "estimated": false,
-        "quality": 47,
-        "bpw": 4.6
-      },
-      {
-        "id": "UD-IQ4_XS",
-        "bytes": 60229510656,
-        "estimated": false,
-        "quality": 46,
-        "bpw": 4.25
-      },
-      {
-        "id": "IQ4_NL",
-        "bytes": 61437470208,
-        "estimated": false,
-        "quality": 46,
-        "bpw": 4.5
-      },
-      {
-        "id": "UD-Q3_K_XL",
-        "bytes": 56970536480,
-        "estimated": false,
-        "quality": 36,
-        "bpw": 3.9
-      },
-      {
-        "id": "Q3_K_M",
-        "bytes": 56420881952,
-        "estimated": false,
-        "quality": 34,
-        "bpw": 3.9
-      },
-      {
-        "id": "UD-IQ3_S",
-        "bytes": 46556959936,
-        "estimated": false,
-        "quality": 32,
-        "bpw": 3.5
-      },
-      {
-        "id": "Q3_K_S",
-        "bytes": 52495013376,
-        "estimated": false,
-        "quality": 28,
-        "bpw": 3.5
-      },
-      {
-        "id": "UD-IQ3_XXS",
-        "bytes": 44745020608,
-        "estimated": false,
-        "quality": 26,
-        "bpw": 3.2
-      },
-      {
-        "id": "UD-Q2_K_XL",
-        "bytes": 41845347520,
-        "estimated": false,
-        "quality": 22,
-        "bpw": 3.35
-      },
-      {
-        "id": "UD-IQ2_XXS",
-        "bytes": 36637668544,
-        "estimated": false,
-        "quality": 13,
-        "bpw": 2.2
-      },
-      {
-        "id": "UD-IQ1_M",
-        "bytes": 34221749440,
-        "estimated": false,
-        "quality": 10,
-        "bpw": 2.0
-      }
-    ],
-    "ollama": "qwen3.5",
-    "description": "Qwen3.5 122B A10B is a 122.1B mixture-of-experts qwen35moe model from unsloth, with about 10.0B parameters active per token. Configured context length is 262,144 tokens. License: apache-2.0. Quant sizes are the GGUF file bytes published on Hugging Face when a file exists.",
-    "sources": {
-      "gguf": "https://huggingface.co/unsloth/Qwen3.5-122B-A10B-GGUF",
-      "config": "https://huggingface.co/Qwen/Qwen3.5-122B-A10B"
-    },
-    "downloadRank": 56
-  },
-  {
-    "id": "unsloth/Phi-4-mini-instruct-GGUF",
-    "slug": "phi-4-mini-instruct",
-    "name": "Phi 4 mini instruct",
-    "author": "unsloth",
-    "baseModel": "microsoft/Phi-4-mini-instruct",
-    "dedupeKey": "microsoft/phi-4-mini-instruct",
-    "paramsB": 3.836,
-    "activeParamsB": null,
-    "activeParamsEstimated": false,
-    "moe": false,
-    "architecture": "phi3",
-    "license": "mit",
-    "contextLength": 131072,
-    "vision": false,
-    "useCases": [
-      "small",
-      "chat"
-    ],
-    "createdAt": "2025-02-28T22:22:06.000Z",
-    "firstSeen": "2026-10-17",
-    "downloads": 114034,
-    "likes": 168,
-    "weightsEstimated": false,
-    "arch": {
-      "layers": 32,
-      "kvHeads": 8,
-      "headDim": 128,
-      "fullAttentionLayers": 32,
-      "slidingLayers": 0,
-      "slidingWindow": null,
-      "linearLayers": 0,
-      "linearStateBytes": 0,
-      "linearStateApproximate": false,
-      "attention": "gqa",
-      "mlaBytesPerLayer": null,
-      "experts": null,
-      "expertsPerTok": null
-    },
-    "quants": [
-      {
-        "id": "BF16",
-        "bytes": 7680694240,
-        "estimated": false,
-        "quality": 98,
-        "bpw": 16.0
-      },
-      {
-        "id": "Q8_0",
-        "bytes": 4084611040,
-        "estimated": false,
-        "quality": 84,
-        "bpw": 8.5
-      },
-      {
-        "id": "Q6_K",
-        "bytes": 3155622880,
-        "estimated": false,
-        "quality": 72,
-        "bpw": 6.56
-      },
-      {
-        "id": "Q5_K_M",
-        "bytes": 2848127968,
-        "estimated": false,
-        "quality": 64,
-        "bpw": 5.7
-      },
-      {
-        "id": "Q4_K_M",
-        "bytes": 2491874272,
-        "estimated": false,
-        "quality": 52,
-        "bpw": 4.85
-      },
-      {
-        "id": "Q3_K_M",
-        "bytes": 2117532640,
-        "estimated": false,
-        "quality": 34,
-        "bpw": 3.9
-      },
-      {
-        "id": "Q2_K",
-        "bytes": 1682635744,
-        "estimated": false,
-        "quality": 20,
-        "bpw": 3.35
-      }
-    ],
-    "ollama": "phi",
-    "description": "Phi 4 mini instruct is a 3.84B dense phi3 model from unsloth. Configured context length is 131,072 tokens. License: mit. Quant sizes are the GGUF file bytes published on Hugging Face when a file exists.",
-    "sources": {
-      "gguf": "https://huggingface.co/unsloth/Phi-4-mini-instruct-GGUF",
-      "config": "https://huggingface.co/microsoft/Phi-4-mini-instruct"
-    },
-    "downloadRank": 57
+    "downloadRank": 60
   },
   {
     "id": "unsloth/DeepSeek-R1-0528-Qwen3-8B-GGUF",
@@ -9761,7 +10098,7 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-R1-0528-Qwen3-8B-GGUF",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B"
     },
-    "downloadRank": 58
+    "downloadRank": 61
   },
   {
     "id": "unsloth/gemma-4-E4B-it-qat-GGUF",
@@ -9824,7 +10161,154 @@
       "gguf": "https://huggingface.co/unsloth/gemma-4-E4B-it-qat-GGUF",
       "config": "https://huggingface.co/google/gemma-4-E4B-it-qat-q4_0-unquantized"
     },
-    "downloadRank": 59
+    "downloadRank": 62
+  },
+  {
+    "id": "bartowski/Qwen2.5-0.5B-Instruct-GGUF",
+    "slug": "qwen2-5-0-5b-instruct",
+    "name": "Qwen2.5 0.5B Instruct",
+    "author": "bartowski",
+    "baseModel": "Qwen/Qwen2.5-0.5B-Instruct",
+    "dedupeKey": "qwen/qwen2.5-0.5b-instruct",
+    "paramsB": 0.494,
+    "activeParamsB": null,
+    "activeParamsEstimated": false,
+    "moe": false,
+    "architecture": "qwen2",
+    "license": "apache-2.0",
+    "contextLength": 32768,
+    "vision": false,
+    "useCases": [
+      "small",
+      "chat"
+    ],
+    "createdAt": "2024-09-17T19:30:40.000Z",
+    "firstSeen": "2026-10-17",
+    "downloads": 96348,
+    "likes": 21,
+    "weightsEstimated": false,
+    "arch": {
+      "layers": 24,
+      "kvHeads": 2,
+      "headDim": 64,
+      "fullAttentionLayers": 24,
+      "slidingLayers": 0,
+      "slidingWindow": null,
+      "linearLayers": 0,
+      "linearStateBytes": 0,
+      "linearStateApproximate": false,
+      "attention": "gqa",
+      "mlaBytesPerLayer": null,
+      "experts": null,
+      "expertsPerTok": null
+    },
+    "quants": [
+      {
+        "id": "F16",
+        "bytes": 994156864,
+        "estimated": false,
+        "quality": 96,
+        "bpw": 16.0
+      },
+      {
+        "id": "Q8_0",
+        "bytes": 531068480,
+        "estimated": false,
+        "quality": 84,
+        "bpw": 8.5
+      },
+      {
+        "id": "Q6_K",
+        "bytes": 505736768,
+        "estimated": false,
+        "quality": 72,
+        "bpw": 6.56
+      },
+      {
+        "id": "Q5_K_M",
+        "bytes": 420086336,
+        "estimated": false,
+        "quality": 64,
+        "bpw": 5.7
+      },
+      {
+        "id": "Q5_K_S",
+        "bytes": 412710464,
+        "estimated": false,
+        "quality": 60,
+        "bpw": 5.5
+      },
+      {
+        "id": "Q4_K_M",
+        "bytes": 397808192,
+        "estimated": false,
+        "quality": 52,
+        "bpw": 4.85
+      },
+      {
+        "id": "Q4_K_S",
+        "bytes": 385472064,
+        "estimated": false,
+        "quality": 47,
+        "bpw": 4.6
+      },
+      {
+        "id": "IQ4_XS",
+        "bytes": 349402688,
+        "estimated": false,
+        "quality": 44,
+        "bpw": 4.25
+      },
+      {
+        "id": "Q4_0",
+        "bytes": 352155200,
+        "estimated": false,
+        "quality": 40,
+        "bpw": 4.5
+      },
+      {
+        "id": "Q3_K_L",
+        "bytes": 369358400,
+        "estimated": false,
+        "quality": 38,
+        "bpw": 4.27
+      },
+      {
+        "id": "Q3_K_M",
+        "bytes": 355466656,
+        "estimated": false,
+        "quality": 34,
+        "bpw": 3.9
+      },
+      {
+        "id": "IQ3_M",
+        "bytes": 342752576,
+        "estimated": false,
+        "quality": 33,
+        "bpw": 3.7
+      },
+      {
+        "id": "Q3_K_S",
+        "bytes": 338263456,
+        "estimated": false,
+        "quality": 28,
+        "bpw": 3.5
+      },
+      {
+        "id": "Q2_K",
+        "bytes": 338607520,
+        "estimated": false,
+        "quality": 20,
+        "bpw": 3.35
+      }
+    ],
+    "ollama": "qwen2.5",
+    "description": "Qwen2.5 0.5B Instruct is a 0.49B dense qwen2 model from bartowski. Configured context length is 32,768 tokens. License: apache-2.0. Quant sizes are the GGUF file bytes published on Hugging Face when a file exists.",
+    "sources": {
+      "gguf": "https://huggingface.co/bartowski/Qwen2.5-0.5B-Instruct-GGUF",
+      "config": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct"
+    },
+    "downloadRank": 63
   },
   {
     "id": "unsloth/Qwen3-14B-GGUF",
@@ -10040,7 +10524,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-14B-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-14B"
     },
-    "downloadRank": 60
+    "downloadRank": 64
   },
   {
     "id": "unsloth/Qwen3-235B-A22B-GGUF",
@@ -10214,154 +10698,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-235B-A22B-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-235B-A22B"
     },
-    "downloadRank": 61
-  },
-  {
-    "id": "bartowski/Qwen2.5-0.5B-Instruct-GGUF",
-    "slug": "qwen2-5-0-5b-instruct",
-    "name": "Qwen2.5 0.5B Instruct",
-    "author": "bartowski",
-    "baseModel": "Qwen/Qwen2.5-0.5B-Instruct",
-    "dedupeKey": "qwen/qwen2.5-0.5b-instruct",
-    "paramsB": 0.494,
-    "activeParamsB": null,
-    "activeParamsEstimated": false,
-    "moe": false,
-    "architecture": "qwen2",
-    "license": "apache-2.0",
-    "contextLength": 32768,
-    "vision": false,
-    "useCases": [
-      "small",
-      "chat"
-    ],
-    "createdAt": "2024-09-17T19:30:40.000Z",
-    "firstSeen": "2026-10-17",
-    "downloads": 93293,
-    "likes": 21,
-    "weightsEstimated": false,
-    "arch": {
-      "layers": 24,
-      "kvHeads": 2,
-      "headDim": 64,
-      "fullAttentionLayers": 24,
-      "slidingLayers": 0,
-      "slidingWindow": null,
-      "linearLayers": 0,
-      "linearStateBytes": 0,
-      "linearStateApproximate": false,
-      "attention": "gqa",
-      "mlaBytesPerLayer": null,
-      "experts": null,
-      "expertsPerTok": null
-    },
-    "quants": [
-      {
-        "id": "F16",
-        "bytes": 994156864,
-        "estimated": false,
-        "quality": 96,
-        "bpw": 16.0
-      },
-      {
-        "id": "Q8_0",
-        "bytes": 531068480,
-        "estimated": false,
-        "quality": 84,
-        "bpw": 8.5
-      },
-      {
-        "id": "Q6_K",
-        "bytes": 505736768,
-        "estimated": false,
-        "quality": 72,
-        "bpw": 6.56
-      },
-      {
-        "id": "Q5_K_M",
-        "bytes": 420086336,
-        "estimated": false,
-        "quality": 64,
-        "bpw": 5.7
-      },
-      {
-        "id": "Q5_K_S",
-        "bytes": 412710464,
-        "estimated": false,
-        "quality": 60,
-        "bpw": 5.5
-      },
-      {
-        "id": "Q4_K_M",
-        "bytes": 397808192,
-        "estimated": false,
-        "quality": 52,
-        "bpw": 4.85
-      },
-      {
-        "id": "Q4_K_S",
-        "bytes": 385472064,
-        "estimated": false,
-        "quality": 47,
-        "bpw": 4.6
-      },
-      {
-        "id": "IQ4_XS",
-        "bytes": 349402688,
-        "estimated": false,
-        "quality": 44,
-        "bpw": 4.25
-      },
-      {
-        "id": "Q4_0",
-        "bytes": 352155200,
-        "estimated": false,
-        "quality": 40,
-        "bpw": 4.5
-      },
-      {
-        "id": "Q3_K_L",
-        "bytes": 369358400,
-        "estimated": false,
-        "quality": 38,
-        "bpw": 4.27
-      },
-      {
-        "id": "Q3_K_M",
-        "bytes": 355466656,
-        "estimated": false,
-        "quality": 34,
-        "bpw": 3.9
-      },
-      {
-        "id": "IQ3_M",
-        "bytes": 342752576,
-        "estimated": false,
-        "quality": 33,
-        "bpw": 3.7
-      },
-      {
-        "id": "Q3_K_S",
-        "bytes": 338263456,
-        "estimated": false,
-        "quality": 28,
-        "bpw": 3.5
-      },
-      {
-        "id": "Q2_K",
-        "bytes": 338607520,
-        "estimated": false,
-        "quality": 20,
-        "bpw": 3.35
-      }
-    ],
-    "ollama": "qwen2.5",
-    "description": "Qwen2.5 0.5B Instruct is a 0.49B dense qwen2 model from bartowski. Configured context length is 32,768 tokens. License: apache-2.0. Quant sizes are the GGUF file bytes published on Hugging Face when a file exists.",
-    "sources": {
-      "gguf": "https://huggingface.co/bartowski/Qwen2.5-0.5B-Instruct-GGUF",
-      "config": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct"
-    },
-    "downloadRank": 62
+    "downloadRank": 65
   },
   {
     "id": "unsloth/DeepSeek-R1-Distill-Qwen-14B-GGUF",
@@ -10458,7 +10795,7 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-14B-GGUF",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B"
     },
-    "downloadRank": 63
+    "downloadRank": 66
   },
   {
     "id": "unsloth/DeepSeek-R1-Distill-Qwen-7B-GGUF",
@@ -10555,7 +10892,7 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-7B-GGUF",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B"
     },
-    "downloadRank": 64
+    "downloadRank": 67
   },
   {
     "id": "unsloth/Mistral-Small-3.2-24B-Instruct-2506-GGUF",
@@ -10772,7 +11109,7 @@
       "gguf": "https://huggingface.co/unsloth/Mistral-Small-3.2-24B-Instruct-2506-GGUF",
       "config": "https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506"
     },
-    "downloadRank": 65
+    "downloadRank": 68
   },
   {
     "id": "unsloth/DeepSeek-V3.1-Terminus-GGUF",
@@ -10988,7 +11325,7 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-V3.1-Terminus-GGUF",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus"
     },
-    "downloadRank": 66
+    "downloadRank": 69
   },
   {
     "id": "unsloth/Qwen3-Next-80B-A3B-Thinking-GGUF",
@@ -11205,7 +11542,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-Next-80B-A3B-Thinking-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Thinking"
     },
-    "downloadRank": 67
+    "downloadRank": 70
   },
   {
     "id": "unsloth/Llama-3.2-1B-Instruct-GGUF",
@@ -11228,7 +11565,7 @@
     ],
     "createdAt": "2024-09-25T19:32:39.000Z",
     "firstSeen": "2026-10-17",
-    "downloads": 81700,
+    "downloads": 81585,
     "likes": 86,
     "weightsEstimated": false,
     "arch": {
@@ -11429,7 +11766,7 @@
       "gguf": "https://huggingface.co/unsloth/Llama-3.2-1B-Instruct-GGUF",
       "config": "https://huggingface.co/unsloth/Llama-3.2-1B-Instruct-GGUF"
     },
-    "downloadRank": 68
+    "downloadRank": 71
   },
   {
     "id": "unsloth/gemma-3-1b-it-GGUF",
@@ -11646,7 +11983,7 @@
       "gguf": "https://huggingface.co/unsloth/gemma-3-1b-it-GGUF",
       "config": "https://huggingface.co/unsloth/gemma-3-1b-it-GGUF"
     },
-    "downloadRank": 69
+    "downloadRank": 72
   },
   {
     "id": "bartowski/Qwen_Qwen2.5-VL-32B-Instruct-GGUF",
@@ -11828,7 +12165,7 @@
       "gguf": "https://huggingface.co/bartowski/Qwen_Qwen2.5-VL-32B-Instruct-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen2.5-VL-32B-Instruct"
     },
-    "downloadRank": 70
+    "downloadRank": 73
   },
   {
     "id": "bartowski/Qwen2.5-3B-Instruct-GGUF",
@@ -11851,7 +12188,7 @@
     ],
     "createdAt": "2024-09-16T14:07:42.000Z",
     "firstSeen": "2026-10-17",
-    "downloads": 70880,
+    "downloads": 73114,
     "likes": 37,
     "weightsEstimated": false,
     "arch": {
@@ -11975,7 +12312,7 @@
       "gguf": "https://huggingface.co/bartowski/Qwen2.5-3B-Instruct-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct"
     },
-    "downloadRank": 71
+    "downloadRank": 74
   },
   {
     "id": "unsloth/Qwen3-Coder-480B-A35B-Instruct-1M-GGUF",
@@ -12177,7 +12514,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-Coder-480B-A35B-Instruct-1M-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct"
     },
-    "downloadRank": 72
+    "downloadRank": 75
   },
   {
     "id": "unsloth/gemma-3-27b-it-GGUF",
@@ -12394,7 +12731,7 @@
       "gguf": "https://huggingface.co/unsloth/gemma-3-27b-it-GGUF",
       "config": "https://huggingface.co/unsloth/gemma-3-27b-it-GGUF"
     },
-    "downloadRank": 73
+    "downloadRank": 76
   },
   {
     "id": "unsloth/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF",
@@ -12554,7 +12891,7 @@
       "gguf": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF",
       "config": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"
     },
-    "downloadRank": 74
+    "downloadRank": 77
   },
   {
     "id": "unsloth/Qwen3-235B-A22B-Thinking-2507-GGUF",
@@ -12736,7 +13073,154 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-235B-A22B-Thinking-2507-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507"
     },
-    "downloadRank": 75
+    "downloadRank": 78
+  },
+  {
+    "id": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+    "slug": "qwen2-5-1-5b-instruct",
+    "name": "Qwen2.5 1.5B Instruct",
+    "author": "bartowski",
+    "baseModel": "Qwen/Qwen2.5-1.5B-Instruct",
+    "dedupeKey": "qwen/qwen2.5-1.5b-instruct",
+    "paramsB": 1.544,
+    "activeParamsB": null,
+    "activeParamsEstimated": false,
+    "moe": false,
+    "architecture": "qwen2",
+    "license": "apache-2.0",
+    "contextLength": 32768,
+    "vision": false,
+    "useCases": [
+      "small",
+      "chat"
+    ],
+    "createdAt": "2024-09-17T19:30:25.000Z",
+    "firstSeen": "2026-10-17",
+    "downloads": 64349,
+    "likes": 25,
+    "weightsEstimated": false,
+    "arch": {
+      "layers": 28,
+      "kvHeads": 2,
+      "headDim": 128,
+      "fullAttentionLayers": 28,
+      "slidingLayers": 0,
+      "slidingWindow": null,
+      "linearLayers": 0,
+      "linearStateBytes": 0,
+      "linearStateApproximate": false,
+      "attention": "gqa",
+      "mlaBytesPerLayer": null,
+      "experts": null,
+      "expertsPerTok": null
+    },
+    "quants": [
+      {
+        "id": "F16",
+        "bytes": 3093669376,
+        "estimated": false,
+        "quality": 96,
+        "bpw": 16.0
+      },
+      {
+        "id": "Q8_0",
+        "bytes": 1646573312,
+        "estimated": false,
+        "quality": 84,
+        "bpw": 8.5
+      },
+      {
+        "id": "Q6_K",
+        "bytes": 1272740096,
+        "estimated": false,
+        "quality": 72,
+        "bpw": 6.56
+      },
+      {
+        "id": "Q5_K_M",
+        "bytes": 1125050624,
+        "estimated": false,
+        "quality": 64,
+        "bpw": 5.7
+      },
+      {
+        "id": "Q5_K_S",
+        "bytes": 1098729728,
+        "estimated": false,
+        "quality": 60,
+        "bpw": 5.5
+      },
+      {
+        "id": "Q4_K_M",
+        "bytes": 986048768,
+        "estimated": false,
+        "quality": 52,
+        "bpw": 4.85
+      },
+      {
+        "id": "Q4_K_S",
+        "bytes": 940312832,
+        "estimated": false,
+        "quality": 47,
+        "bpw": 4.6
+      },
+      {
+        "id": "IQ4_XS",
+        "bytes": 895731968,
+        "estimated": false,
+        "quality": 44,
+        "bpw": 4.25
+      },
+      {
+        "id": "Q4_0",
+        "bytes": 934955264,
+        "estimated": false,
+        "quality": 40,
+        "bpw": 4.5
+      },
+      {
+        "id": "Q3_K_L",
+        "bytes": 880163072,
+        "estimated": false,
+        "quality": 38,
+        "bpw": 4.27
+      },
+      {
+        "id": "Q3_K_M",
+        "bytes": 824178784,
+        "estimated": false,
+        "quality": 34,
+        "bpw": 3.9
+      },
+      {
+        "id": "IQ3_M",
+        "bytes": 776664320,
+        "estimated": false,
+        "quality": 33,
+        "bpw": 3.7
+      },
+      {
+        "id": "Q3_K_S",
+        "bytes": 760944736,
+        "estimated": false,
+        "quality": 28,
+        "bpw": 3.5
+      },
+      {
+        "id": "Q2_K",
+        "bytes": 676304992,
+        "estimated": false,
+        "quality": 20,
+        "bpw": 3.35
+      }
+    ],
+    "ollama": "qwen2.5",
+    "description": "Qwen2.5 1.5B Instruct is a 1.54B dense qwen2 model from bartowski. Configured context length is 32,768 tokens. License: apache-2.0. Quant sizes are the GGUF file bytes published on Hugging Face when a file exists.",
+    "sources": {
+      "gguf": "https://huggingface.co/bartowski/Qwen2.5-1.5B-Instruct-GGUF",
+      "config": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct"
+    },
+    "downloadRank": 79
   },
   {
     "id": "unsloth/GLM-4.6V-Flash-GGUF",
@@ -12953,154 +13437,7 @@
       "gguf": "https://huggingface.co/unsloth/GLM-4.6V-Flash-GGUF",
       "config": "https://huggingface.co/zai-org/GLM-4.6V-Flash"
     },
-    "downloadRank": 76
-  },
-  {
-    "id": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
-    "slug": "qwen2-5-1-5b-instruct",
-    "name": "Qwen2.5 1.5B Instruct",
-    "author": "bartowski",
-    "baseModel": "Qwen/Qwen2.5-1.5B-Instruct",
-    "dedupeKey": "qwen/qwen2.5-1.5b-instruct",
-    "paramsB": 1.544,
-    "activeParamsB": null,
-    "activeParamsEstimated": false,
-    "moe": false,
-    "architecture": "qwen2",
-    "license": "apache-2.0",
-    "contextLength": 32768,
-    "vision": false,
-    "useCases": [
-      "small",
-      "chat"
-    ],
-    "createdAt": "2024-09-17T19:30:25.000Z",
-    "firstSeen": "2026-10-17",
-    "downloads": 61611,
-    "likes": 25,
-    "weightsEstimated": false,
-    "arch": {
-      "layers": 28,
-      "kvHeads": 2,
-      "headDim": 128,
-      "fullAttentionLayers": 28,
-      "slidingLayers": 0,
-      "slidingWindow": null,
-      "linearLayers": 0,
-      "linearStateBytes": 0,
-      "linearStateApproximate": false,
-      "attention": "gqa",
-      "mlaBytesPerLayer": null,
-      "experts": null,
-      "expertsPerTok": null
-    },
-    "quants": [
-      {
-        "id": "F16",
-        "bytes": 3093669376,
-        "estimated": false,
-        "quality": 96,
-        "bpw": 16.0
-      },
-      {
-        "id": "Q8_0",
-        "bytes": 1646573312,
-        "estimated": false,
-        "quality": 84,
-        "bpw": 8.5
-      },
-      {
-        "id": "Q6_K",
-        "bytes": 1272740096,
-        "estimated": false,
-        "quality": 72,
-        "bpw": 6.56
-      },
-      {
-        "id": "Q5_K_M",
-        "bytes": 1125050624,
-        "estimated": false,
-        "quality": 64,
-        "bpw": 5.7
-      },
-      {
-        "id": "Q5_K_S",
-        "bytes": 1098729728,
-        "estimated": false,
-        "quality": 60,
-        "bpw": 5.5
-      },
-      {
-        "id": "Q4_K_M",
-        "bytes": 986048768,
-        "estimated": false,
-        "quality": 52,
-        "bpw": 4.85
-      },
-      {
-        "id": "Q4_K_S",
-        "bytes": 940312832,
-        "estimated": false,
-        "quality": 47,
-        "bpw": 4.6
-      },
-      {
-        "id": "IQ4_XS",
-        "bytes": 895731968,
-        "estimated": false,
-        "quality": 44,
-        "bpw": 4.25
-      },
-      {
-        "id": "Q4_0",
-        "bytes": 934955264,
-        "estimated": false,
-        "quality": 40,
-        "bpw": 4.5
-      },
-      {
-        "id": "Q3_K_L",
-        "bytes": 880163072,
-        "estimated": false,
-        "quality": 38,
-        "bpw": 4.27
-      },
-      {
-        "id": "Q3_K_M",
-        "bytes": 824178784,
-        "estimated": false,
-        "quality": 34,
-        "bpw": 3.9
-      },
-      {
-        "id": "IQ3_M",
-        "bytes": 776664320,
-        "estimated": false,
-        "quality": 33,
-        "bpw": 3.7
-      },
-      {
-        "id": "Q3_K_S",
-        "bytes": 760944736,
-        "estimated": false,
-        "quality": 28,
-        "bpw": 3.5
-      },
-      {
-        "id": "Q2_K",
-        "bytes": 676304992,
-        "estimated": false,
-        "quality": 20,
-        "bpw": 3.35
-      }
-    ],
-    "ollama": "qwen2.5",
-    "description": "Qwen2.5 1.5B Instruct is a 1.54B dense qwen2 model from bartowski. Configured context length is 32,768 tokens. License: apache-2.0. Quant sizes are the GGUF file bytes published on Hugging Face when a file exists.",
-    "sources": {
-      "gguf": "https://huggingface.co/bartowski/Qwen2.5-1.5B-Instruct-GGUF",
-      "config": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct"
-    },
-    "downloadRank": 77
+    "downloadRank": 80
   },
   {
     "id": "unsloth/Qwen3-32B-GGUF",
@@ -13316,7 +13653,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-32B-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-32B"
     },
-    "downloadRank": 78
+    "downloadRank": 81
   },
   {
     "id": "unsloth/medgemma-4b-it-GGUF",
@@ -13534,7 +13871,7 @@
       "gguf": "https://huggingface.co/unsloth/medgemma-4b-it-GGUF",
       "config": "https://huggingface.co/unsloth/medgemma-4b-it-GGUF"
     },
-    "downloadRank": 79
+    "downloadRank": 82
   },
   {
     "id": "bartowski/stepfun-ai_Step-3.5-Flash-GGUF",
@@ -13722,7 +14059,7 @@
       "gguf": "https://huggingface.co/bartowski/stepfun-ai_Step-3.5-Flash-GGUF",
       "config": "https://huggingface.co/stepfun-ai/Step-3.5-Flash"
     },
-    "downloadRank": 80
+    "downloadRank": 83
   },
   {
     "id": "unsloth/DeepSeek-R1-Distill-Llama-8B-GGUF",
@@ -13945,7 +14282,7 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Llama-8B-GGUF",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B"
     },
-    "downloadRank": 81
+    "downloadRank": 84
   },
   {
     "id": "unsloth/Qwen2.5-VL-3B-Instruct-GGUF",
@@ -14163,7 +14500,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen2.5-VL-3B-Instruct-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct"
     },
-    "downloadRank": 82
+    "downloadRank": 85
   },
   {
     "id": "bartowski/Codestral-22B-v0.1-GGUF",
@@ -14185,7 +14522,7 @@
     ],
     "createdAt": "2024-05-29T17:52:02.000Z",
     "firstSeen": "2026-12-04",
-    "downloads": 43079,
+    "downloads": 43125,
     "likes": 205,
     "weightsEstimated": false,
     "arch": {
@@ -14309,7 +14646,7 @@
       "gguf": "https://huggingface.co/bartowski/Codestral-22B-v0.1-GGUF",
       "config": "https://huggingface.co/mistralai/Codestral-22B-v0.1"
     },
-    "downloadRank": 83
+    "downloadRank": 86
   },
   {
     "id": "unsloth/DeepSeek-R1-Distill-Qwen-32B-GGUF",
@@ -14406,7 +14743,7 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-32B-GGUF",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B"
     },
-    "downloadRank": 84
+    "downloadRank": 87
   },
   {
     "id": "unsloth/Llama-4-Scout-17B-16E-Instruct-GGUF",
@@ -14623,7 +14960,7 @@
       "gguf": "https://huggingface.co/unsloth/Llama-4-Scout-17B-16E-Instruct-GGUF",
       "config": "https://huggingface.co/unsloth/Llama-4-Scout-17B-16E-Instruct-GGUF"
     },
-    "downloadRank": 85
+    "downloadRank": 88
   },
   {
     "id": "unsloth/Qwen3.5-397B-A17B-GGUF",
@@ -14847,7 +15184,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3.5-397B-A17B-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3.5-397B-A17B"
     },
-    "downloadRank": 86
+    "downloadRank": 89
   },
   {
     "id": "unsloth/Llama-4-Maverick-17B-128E-Instruct-GGUF",
@@ -15064,7 +15401,7 @@
       "gguf": "https://huggingface.co/unsloth/Llama-4-Maverick-17B-128E-Instruct-GGUF",
       "config": "https://huggingface.co/unsloth/Llama-4-Maverick-17B-128E-Instruct-GGUF"
     },
-    "downloadRank": 87
+    "downloadRank": 90
   },
   {
     "id": "unsloth/Qwen3-VL-30B-A3B-Instruct-GGUF",
@@ -15281,7 +15618,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-VL-30B-A3B-Instruct-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-VL-30B-A3B-Instruct"
     },
-    "downloadRank": 88
+    "downloadRank": 91
   },
   {
     "id": "unsloth/Llama-3.3-70B-Instruct-GGUF",
@@ -15504,7 +15841,7 @@
       "gguf": "https://huggingface.co/unsloth/Llama-3.3-70B-Instruct-GGUF",
       "config": "https://huggingface.co/unsloth/Llama-3.3-70B-Instruct-GGUF"
     },
-    "downloadRank": 89
+    "downloadRank": 92
   },
   {
     "id": "unsloth/DeepSeek-R1-Distill-Llama-70B-GGUF",
@@ -15727,7 +16064,7 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Llama-70B-GGUF",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-70B"
     },
-    "downloadRank": 90
+    "downloadRank": 93
   },
   {
     "id": "unsloth/Ministral-3-14B-Instruct-2512-GGUF",
@@ -15944,7 +16281,7 @@
       "gguf": "https://huggingface.co/unsloth/Ministral-3-14B-Instruct-2512-GGUF",
       "config": "https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512"
     },
-    "downloadRank": 91
+    "downloadRank": 94
   },
   {
     "id": "unsloth/Nemotron-3-Nano-30B-A3B-GGUF",
@@ -16146,7 +16483,7 @@
       "gguf": "https://huggingface.co/unsloth/Nemotron-3-Nano-30B-A3B-GGUF",
       "config": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16"
     },
-    "downloadRank": 92
+    "downloadRank": 95
   },
   {
     "id": "unsloth/LFM2.5-1.2B-Instruct-GGUF",
@@ -16321,7 +16658,7 @@
       "gguf": "https://huggingface.co/unsloth/LFM2.5-1.2B-Instruct-GGUF",
       "config": "https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct"
     },
-    "downloadRank": 93
+    "downloadRank": 96
   },
   {
     "id": "unsloth/NVIDIA-Nemotron-3-Nano-4B-GGUF",
@@ -16517,7 +16854,7 @@
       "gguf": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3-Nano-4B-GGUF",
       "config": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16"
     },
-    "downloadRank": 94
+    "downloadRank": 97
   },
   {
     "id": "unsloth/DeepSeek-V3.2-GGUF",
@@ -16733,7 +17070,7 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-V3.2-GGUF",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2"
     },
-    "downloadRank": 95
+    "downloadRank": 98
   },
   {
     "id": "unsloth/Ministral-3-3B-Instruct-2512-GGUF",
@@ -16951,7 +17288,7 @@
       "gguf": "https://huggingface.co/unsloth/Ministral-3-3B-Instruct-2512-GGUF",
       "config": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512"
     },
-    "downloadRank": 96
+    "downloadRank": 99
   },
   {
     "id": "unsloth/Qwen3-30B-A3B-Thinking-2507-GGUF",
@@ -17168,7 +17505,104 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-30B-A3B-Thinking-2507-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-30B-A3B-Thinking-2507"
     },
-    "downloadRank": 97
+    "downloadRank": 100
+  },
+  {
+    "id": "unsloth/Qwen2.5-Coder-7B-Instruct-GGUF",
+    "slug": "qwen2-5-coder-7b-instruct",
+    "name": "Qwen2.5 Coder 7B Instruct",
+    "author": "unsloth",
+    "baseModel": "Qwen/Qwen2.5-Coder-7B-Instruct",
+    "dedupeKey": "qwen/qwen2.5-coder-7b-instruct",
+    "paramsB": 7.616,
+    "activeParamsB": null,
+    "activeParamsEstimated": false,
+    "moe": false,
+    "architecture": "qwen2",
+    "license": "apache-2.0",
+    "contextLength": 32768,
+    "vision": false,
+    "useCases": [
+      "coding"
+    ],
+    "createdAt": "2024-11-12T07:21:08.000Z",
+    "firstSeen": "2026-10-31",
+    "downloads": 29170,
+    "likes": 30,
+    "weightsEstimated": false,
+    "arch": {
+      "layers": 28,
+      "kvHeads": 4,
+      "headDim": 128,
+      "fullAttentionLayers": 28,
+      "slidingLayers": 0,
+      "slidingWindow": null,
+      "linearLayers": 0,
+      "linearStateBytes": 0,
+      "linearStateApproximate": false,
+      "attention": "gqa",
+      "mlaBytesPerLayer": null,
+      "experts": null,
+      "expertsPerTok": null
+    },
+    "quants": [
+      {
+        "id": "F16",
+        "bytes": 15237853152,
+        "estimated": false,
+        "quality": 96,
+        "bpw": 16.0
+      },
+      {
+        "id": "Q8_0",
+        "bytes": 8098525152,
+        "estimated": false,
+        "quality": 84,
+        "bpw": 8.5
+      },
+      {
+        "id": "Q6_K",
+        "bytes": 6254198752,
+        "estimated": false,
+        "quality": 72,
+        "bpw": 6.56
+      },
+      {
+        "id": "Q5_K_M",
+        "bytes": 5444831200,
+        "estimated": false,
+        "quality": 64,
+        "bpw": 5.7
+      },
+      {
+        "id": "Q4_K_M",
+        "bytes": 4683073504,
+        "estimated": false,
+        "quality": 52,
+        "bpw": 4.85
+      },
+      {
+        "id": "Q3_K_M",
+        "bytes": 3808391136,
+        "estimated": false,
+        "quality": 34,
+        "bpw": 3.9
+      },
+      {
+        "id": "Q2_K",
+        "bytes": 3015940064,
+        "estimated": false,
+        "quality": 20,
+        "bpw": 3.35
+      }
+    ],
+    "ollama": "qwen2.5",
+    "description": "Qwen2.5 Coder 7B Instruct is a 7.62B dense qwen2 model from unsloth. Configured context length is 32,768 tokens. License: apache-2.0. Quant sizes are the GGUF file bytes published on Hugging Face when a file exists.",
+    "sources": {
+      "gguf": "https://huggingface.co/unsloth/Qwen2.5-Coder-7B-Instruct-GGUF",
+      "config": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct"
+    },
+    "downloadRank": 101
   },
   {
     "id": "unsloth/Qwen3-VL-32B-Instruct-GGUF",
@@ -17385,7 +17819,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-VL-32B-Instruct-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-VL-32B-Instruct"
     },
-    "downloadRank": 98
+    "downloadRank": 102
   },
   {
     "id": "unsloth/medgemma-27b-text-it-GGUF",
@@ -17594,7 +18028,7 @@
       "gguf": "https://huggingface.co/unsloth/medgemma-27b-text-it-GGUF",
       "config": "https://huggingface.co/unsloth/medgemma-27b-text-it-GGUF"
     },
-    "downloadRank": 99
+    "downloadRank": 103
   },
   {
     "id": "unsloth/granite-4.1-30b-GGUF",
@@ -17789,7 +18223,7 @@
       "gguf": "https://huggingface.co/unsloth/granite-4.1-30b-GGUF",
       "config": "https://huggingface.co/ibm-granite/granite-4.1-30b"
     },
-    "downloadRank": 100
+    "downloadRank": 104
   },
   {
     "id": "unsloth/Mistral-Small-4-119B-2603-GGUF",
@@ -17985,7 +18419,7 @@
       "gguf": "https://huggingface.co/unsloth/Mistral-Small-4-119B-2603-GGUF",
       "config": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603"
     },
-    "downloadRank": 101
+    "downloadRank": 105
   },
   {
     "id": "unsloth/GLM-4.7-GGUF",
@@ -18201,7 +18635,7 @@
       "gguf": "https://huggingface.co/unsloth/GLM-4.7-GGUF",
       "config": "https://huggingface.co/zai-org/GLM-4.7"
     },
-    "downloadRank": 102
+    "downloadRank": 106
   },
   {
     "id": "unsloth/NVIDIA-Nemotron-3-Nano-Omni-30B-A3B-Reasoning-GGUF",
@@ -18377,7 +18811,7 @@
       "gguf": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3-Nano-Omni-30B-A3B-Reasoning-GGUF",
       "config": "https://huggingface.co/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16"
     },
-    "downloadRank": 103
+    "downloadRank": 107
   },
   {
     "id": "unsloth/Ministral-3-8B-Instruct-2512-GGUF",
@@ -18594,7 +19028,7 @@
       "gguf": "https://huggingface.co/unsloth/Ministral-3-8B-Instruct-2512-GGUF",
       "config": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512"
     },
-    "downloadRank": 104
+    "downloadRank": 108
   },
   {
     "id": "unsloth/Phi-4-mini-reasoning-GGUF",
@@ -18798,104 +19232,7 @@
       "gguf": "https://huggingface.co/unsloth/Phi-4-mini-reasoning-GGUF",
       "config": "https://huggingface.co/microsoft/Phi-4-mini-reasoning"
     },
-    "downloadRank": 105
-  },
-  {
-    "id": "unsloth/Qwen2.5-Coder-7B-Instruct-GGUF",
-    "slug": "qwen2-5-coder-7b-instruct",
-    "name": "Qwen2.5 Coder 7B Instruct",
-    "author": "unsloth",
-    "baseModel": "Qwen/Qwen2.5-Coder-7B-Instruct",
-    "dedupeKey": "qwen/qwen2.5-coder-7b-instruct",
-    "paramsB": 7.616,
-    "activeParamsB": null,
-    "activeParamsEstimated": false,
-    "moe": false,
-    "architecture": "qwen2",
-    "license": "apache-2.0",
-    "contextLength": 32768,
-    "vision": false,
-    "useCases": [
-      "coding"
-    ],
-    "createdAt": "2024-11-12T07:21:08.000Z",
-    "firstSeen": "2026-10-31",
-    "downloads": 24067,
-    "likes": 30,
-    "weightsEstimated": false,
-    "arch": {
-      "layers": 28,
-      "kvHeads": 4,
-      "headDim": 128,
-      "fullAttentionLayers": 28,
-      "slidingLayers": 0,
-      "slidingWindow": null,
-      "linearLayers": 0,
-      "linearStateBytes": 0,
-      "linearStateApproximate": false,
-      "attention": "gqa",
-      "mlaBytesPerLayer": null,
-      "experts": null,
-      "expertsPerTok": null
-    },
-    "quants": [
-      {
-        "id": "F16",
-        "bytes": 15237853152,
-        "estimated": false,
-        "quality": 96,
-        "bpw": 16.0
-      },
-      {
-        "id": "Q8_0",
-        "bytes": 8098525152,
-        "estimated": false,
-        "quality": 84,
-        "bpw": 8.5
-      },
-      {
-        "id": "Q6_K",
-        "bytes": 6254198752,
-        "estimated": false,
-        "quality": 72,
-        "bpw": 6.56
-      },
-      {
-        "id": "Q5_K_M",
-        "bytes": 5444831200,
-        "estimated": false,
-        "quality": 64,
-        "bpw": 5.7
-      },
-      {
-        "id": "Q4_K_M",
-        "bytes": 4683073504,
-        "estimated": false,
-        "quality": 52,
-        "bpw": 4.85
-      },
-      {
-        "id": "Q3_K_M",
-        "bytes": 3808391136,
-        "estimated": false,
-        "quality": 34,
-        "bpw": 3.9
-      },
-      {
-        "id": "Q2_K",
-        "bytes": 3015940064,
-        "estimated": false,
-        "quality": 20,
-        "bpw": 3.35
-      }
-    ],
-    "ollama": "qwen2.5",
-    "description": "Qwen2.5 Coder 7B Instruct is a 7.62B dense qwen2 model from unsloth. Configured context length is 32,768 tokens. License: apache-2.0. Quant sizes are the GGUF file bytes published on Hugging Face when a file exists.",
-    "sources": {
-      "gguf": "https://huggingface.co/unsloth/Qwen2.5-Coder-7B-Instruct-GGUF",
-      "config": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct"
-    },
-    "downloadRank": 106
+    "downloadRank": 109
   },
   {
     "id": "unsloth/GLM-4.7-Flash-REAP-23B-A3B-GGUF",
@@ -19111,7 +19448,7 @@
       "gguf": "https://huggingface.co/unsloth/GLM-4.7-Flash-REAP-23B-A3B-GGUF",
       "config": "https://huggingface.co/cerebras/GLM-4.7-Flash-REAP-23B-A3B"
     },
-    "downloadRank": 107
+    "downloadRank": 110
   },
   {
     "id": "unsloth/MiniMax-M3.1-Flash-GGUF",
@@ -19209,7 +19546,7 @@
       "gguf": "https://huggingface.co/unsloth/MiniMax-M3.1-Flash-GGUF",
       "config": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
     },
-    "downloadRank": 108
+    "downloadRank": 111
   },
   {
     "id": "unsloth/Apertus-8B-Instruct-2509-GGUF",
@@ -19425,7 +19762,7 @@
       "gguf": "https://huggingface.co/unsloth/Apertus-8B-Instruct-2509-GGUF",
       "config": "https://huggingface.co/swiss-ai/Apertus-8B-Instruct-2509"
     },
-    "downloadRank": 109
+    "downloadRank": 112
   },
   {
     "id": "unsloth/LFM2.5-8B-A1B-GGUF",
@@ -19613,7 +19950,7 @@
       "gguf": "https://huggingface.co/unsloth/LFM2.5-8B-A1B-GGUF",
       "config": "https://huggingface.co/LiquidAI/LFM2.5-8B-A1B"
     },
-    "downloadRank": 110
+    "downloadRank": 113
   },
   {
     "id": "unsloth/Ministral-3-14B-Reasoning-2512-GGUF",
@@ -19831,7 +20168,7 @@
       "gguf": "https://huggingface.co/unsloth/Ministral-3-14B-Reasoning-2512-GGUF",
       "config": "https://huggingface.co/mistralai/Ministral-3-14B-Reasoning-2512"
     },
-    "downloadRank": 111
+    "downloadRank": 114
   },
   {
     "id": "unsloth/Ministral-3-8B-Reasoning-2512-GGUF",
@@ -20049,7 +20386,7 @@
       "gguf": "https://huggingface.co/unsloth/Ministral-3-8B-Reasoning-2512-GGUF",
       "config": "https://huggingface.co/mistralai/Ministral-3-8B-Reasoning-2512"
     },
-    "downloadRank": 112
+    "downloadRank": 115
   },
   {
     "id": "unsloth/Devstral-2-123B-Instruct-2512-GGUF",
@@ -20265,7 +20602,7 @@
       "gguf": "https://huggingface.co/unsloth/Devstral-2-123B-Instruct-2512-GGUF",
       "config": "https://huggingface.co/mistralai/Devstral-2-123B-Instruct-2512"
     },
-    "downloadRank": 113
+    "downloadRank": 116
   },
   {
     "id": "unsloth/DeepSeek-V3-GGUF",
@@ -20355,7 +20692,7 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-V3-GGUF",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-V3"
     },
-    "downloadRank": 114
+    "downloadRank": 117
   },
   {
     "id": "unsloth/Qwen3-4B-Thinking-2507-GGUF",
@@ -20572,7 +20909,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-4B-Thinking-2507-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507"
     },
-    "downloadRank": 115
+    "downloadRank": 118
   },
   {
     "id": "unsloth/Llama-3.1-8B-Instruct-GGUF",
@@ -20781,7 +21118,7 @@
       "gguf": "https://huggingface.co/unsloth/Llama-3.1-8B-Instruct-GGUF",
       "config": "https://huggingface.co/unsloth/Llama-3.1-8B-Instruct-GGUF"
     },
-    "downloadRank": 116
+    "downloadRank": 119
   },
   {
     "id": "unsloth/Qwen3-VL-2B-Thinking-GGUF",
@@ -21000,7 +21337,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-VL-2B-Thinking-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-VL-2B-Thinking"
     },
-    "downloadRank": 117
+    "downloadRank": 120
   },
   {
     "id": "unsloth/GLM-4.6-GGUF",
@@ -21216,7 +21553,7 @@
       "gguf": "https://huggingface.co/unsloth/GLM-4.6-GGUF",
       "config": "https://huggingface.co/zai-org/GLM-4.6"
     },
-    "downloadRank": 118
+    "downloadRank": 121
   },
   {
     "id": "unsloth/DeepSeek-R1-0528-GGUF",
@@ -21432,7 +21769,194 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-R1-0528-GGUF",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-R1-0528"
     },
-    "downloadRank": 119
+    "downloadRank": 122
+  },
+  {
+    "id": "unsloth/Qwen2.5-Coder-14B-Instruct-128K-GGUF",
+    "slug": "qwen2-5-coder-14b-instruct-128k",
+    "name": "Qwen2.5 Coder 14B Instruct 128K",
+    "author": "unsloth",
+    "baseModel": "Qwen/Qwen2.5-Coder-14B-Instruct",
+    "dedupeKey": "qwen/qwen2.5-coder-14b-instruct",
+    "paramsB": 14.77,
+    "activeParamsB": null,
+    "activeParamsEstimated": false,
+    "moe": false,
+    "architecture": "qwen2",
+    "license": "apache-2.0",
+    "contextLength": 131072,
+    "vision": false,
+    "useCases": [
+      "coding"
+    ],
+    "createdAt": "2024-11-12T11:15:19.000Z",
+    "firstSeen": "2026-11-30",
+    "downloads": 18146,
+    "likes": 54,
+    "weightsEstimated": false,
+    "arch": {
+      "layers": 48,
+      "kvHeads": 8,
+      "headDim": 128,
+      "fullAttentionLayers": 48,
+      "slidingLayers": 0,
+      "slidingWindow": null,
+      "linearLayers": 0,
+      "linearStateBytes": 0,
+      "linearStateApproximate": false,
+      "attention": "gqa",
+      "mlaBytesPerLayer": null,
+      "experts": null,
+      "expertsPerTok": null
+    },
+    "quants": [
+      {
+        "id": "F16",
+        "bytes": 29547716192,
+        "estimated": false,
+        "quality": 96,
+        "bpw": 16.0
+      },
+      {
+        "id": "Q8_0",
+        "bytes": 15701597792,
+        "estimated": false,
+        "quality": 84,
+        "bpw": 8.5
+      },
+      {
+        "id": "Q6_K",
+        "bytes": 12124683872,
+        "estimated": false,
+        "quality": 72,
+        "bpw": 6.56
+      },
+      {
+        "id": "Q5_K_M",
+        "bytes": 10508873312,
+        "estimated": false,
+        "quality": 64,
+        "bpw": 5.7
+      },
+      {
+        "id": "Q4_K_M",
+        "bytes": 8988110432,
+        "estimated": false,
+        "quality": 52,
+        "bpw": 4.85
+      },
+      {
+        "id": "Q3_K_M",
+        "bytes": 7339204192,
+        "estimated": false,
+        "quality": 34,
+        "bpw": 3.9
+      },
+      {
+        "id": "Q2_K",
+        "bytes": 5770497632,
+        "estimated": false,
+        "quality": 20,
+        "bpw": 3.35
+      }
+    ],
+    "ollama": "qwen2.5",
+    "description": "Qwen2.5 Coder 14B Instruct 128K is a 14.8B dense qwen2 model from unsloth. Configured context length is 131,072 tokens. License: apache-2.0. Quant sizes are the GGUF file bytes published on Hugging Face when a file exists.",
+    "sources": {
+      "gguf": "https://huggingface.co/unsloth/Qwen2.5-Coder-14B-Instruct-128K-GGUF",
+      "config": "https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct"
+    },
+    "downloadRank": 123
+  },
+  {
+    "id": "unsloth/Qwen2.5-Coder-32B-Instruct-128K-GGUF",
+    "slug": "qwen2-5-coder-32b-instruct-128k",
+    "name": "Qwen2.5 Coder 32B Instruct 128K",
+    "author": "unsloth",
+    "baseModel": "Qwen/Qwen2.5-Coder-32B-Instruct",
+    "dedupeKey": "qwen/qwen2.5-coder-32b-instruct",
+    "paramsB": 32.764,
+    "activeParamsB": null,
+    "activeParamsEstimated": false,
+    "moe": false,
+    "architecture": "qwen2",
+    "license": "apache-2.0",
+    "contextLength": 131072,
+    "vision": false,
+    "useCases": [
+      "coding"
+    ],
+    "createdAt": "2024-11-12T09:43:02.000Z",
+    "firstSeen": "2026-11-30",
+    "downloads": 17705,
+    "likes": 84,
+    "weightsEstimated": false,
+    "arch": {
+      "layers": 64,
+      "kvHeads": 8,
+      "headDim": 128,
+      "fullAttentionLayers": 64,
+      "slidingLayers": 0,
+      "slidingWindow": null,
+      "linearLayers": 0,
+      "linearStateBytes": 0,
+      "linearStateApproximate": false,
+      "attention": "gqa",
+      "mlaBytesPerLayer": null,
+      "experts": null,
+      "expertsPerTok": null
+    },
+    "quants": [
+      {
+        "id": "Q8_0",
+        "bytes": 34820884832,
+        "estimated": false,
+        "quality": 84,
+        "bpw": 8.5
+      },
+      {
+        "id": "Q6_K",
+        "bytes": 26886154592,
+        "estimated": false,
+        "quality": 72,
+        "bpw": 6.56
+      },
+      {
+        "id": "Q5_K_M",
+        "bytes": 23262157152,
+        "estimated": false,
+        "quality": 64,
+        "bpw": 5.7
+      },
+      {
+        "id": "Q4_K_M",
+        "bytes": 19851336032,
+        "estimated": false,
+        "quality": 52,
+        "bpw": 4.85
+      },
+      {
+        "id": "Q3_K_M",
+        "bytes": 15935048032,
+        "estimated": false,
+        "quality": 34,
+        "bpw": 3.9
+      },
+      {
+        "id": "Q2_K",
+        "bytes": 12313098592,
+        "estimated": false,
+        "quality": 20,
+        "bpw": 3.35
+      }
+    ],
+    "ollama": "qwen2.5",
+    "description": "Qwen2.5 Coder 32B Instruct 128K is a 32.8B dense qwen2 model from unsloth. Configured context length is 131,072 tokens. License: apache-2.0. Quant sizes are the GGUF file bytes published on Hugging Face when a file exists.",
+    "sources": {
+      "gguf": "https://huggingface.co/unsloth/Qwen2.5-Coder-32B-Instruct-128K-GGUF",
+      "config": "https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct"
+    },
+    "downloadRank": 124
   },
   {
     "id": "unsloth/Ministral-3-3B-Reasoning-2512-GGUF",
@@ -21651,194 +22175,7 @@
       "gguf": "https://huggingface.co/unsloth/Ministral-3-3B-Reasoning-2512-GGUF",
       "config": "https://huggingface.co/mistralai/Ministral-3-3B-Reasoning-2512"
     },
-    "downloadRank": 120
-  },
-  {
-    "id": "unsloth/Qwen2.5-Coder-14B-Instruct-128K-GGUF",
-    "slug": "qwen2-5-coder-14b-instruct-128k",
-    "name": "Qwen2.5 Coder 14B Instruct 128K",
-    "author": "unsloth",
-    "baseModel": "Qwen/Qwen2.5-Coder-14B-Instruct",
-    "dedupeKey": "qwen/qwen2.5-coder-14b-instruct",
-    "paramsB": 14.77,
-    "activeParamsB": null,
-    "activeParamsEstimated": false,
-    "moe": false,
-    "architecture": "qwen2",
-    "license": "apache-2.0",
-    "contextLength": 131072,
-    "vision": false,
-    "useCases": [
-      "coding"
-    ],
-    "createdAt": "2024-11-12T11:15:19.000Z",
-    "firstSeen": "2026-11-30",
-    "downloads": 17385,
-    "likes": 54,
-    "weightsEstimated": false,
-    "arch": {
-      "layers": 48,
-      "kvHeads": 8,
-      "headDim": 128,
-      "fullAttentionLayers": 48,
-      "slidingLayers": 0,
-      "slidingWindow": null,
-      "linearLayers": 0,
-      "linearStateBytes": 0,
-      "linearStateApproximate": false,
-      "attention": "gqa",
-      "mlaBytesPerLayer": null,
-      "experts": null,
-      "expertsPerTok": null
-    },
-    "quants": [
-      {
-        "id": "F16",
-        "bytes": 29547716192,
-        "estimated": false,
-        "quality": 96,
-        "bpw": 16.0
-      },
-      {
-        "id": "Q8_0",
-        "bytes": 15701597792,
-        "estimated": false,
-        "quality": 84,
-        "bpw": 8.5
-      },
-      {
-        "id": "Q6_K",
-        "bytes": 12124683872,
-        "estimated": false,
-        "quality": 72,
-        "bpw": 6.56
-      },
-      {
-        "id": "Q5_K_M",
-        "bytes": 10508873312,
-        "estimated": false,
-        "quality": 64,
-        "bpw": 5.7
-      },
-      {
-        "id": "Q4_K_M",
-        "bytes": 8988110432,
-        "estimated": false,
-        "quality": 52,
-        "bpw": 4.85
-      },
-      {
-        "id": "Q3_K_M",
-        "bytes": 7339204192,
-        "estimated": false,
-        "quality": 34,
-        "bpw": 3.9
-      },
-      {
-        "id": "Q2_K",
-        "bytes": 5770497632,
-        "estimated": false,
-        "quality": 20,
-        "bpw": 3.35
-      }
-    ],
-    "ollama": "qwen2.5",
-    "description": "Qwen2.5 Coder 14B Instruct 128K is a 14.8B dense qwen2 model from unsloth. Configured context length is 131,072 tokens. License: apache-2.0. Quant sizes are the GGUF file bytes published on Hugging Face when a file exists.",
-    "sources": {
-      "gguf": "https://huggingface.co/unsloth/Qwen2.5-Coder-14B-Instruct-128K-GGUF",
-      "config": "https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct"
-    },
-    "downloadRank": 121
-  },
-  {
-    "id": "unsloth/Qwen2.5-Coder-32B-Instruct-128K-GGUF",
-    "slug": "qwen2-5-coder-32b-instruct-128k",
-    "name": "Qwen2.5 Coder 32B Instruct 128K",
-    "author": "unsloth",
-    "baseModel": "Qwen/Qwen2.5-Coder-32B-Instruct",
-    "dedupeKey": "qwen/qwen2.5-coder-32b-instruct",
-    "paramsB": 32.764,
-    "activeParamsB": null,
-    "activeParamsEstimated": false,
-    "moe": false,
-    "architecture": "qwen2",
-    "license": "apache-2.0",
-    "contextLength": 131072,
-    "vision": false,
-    "useCases": [
-      "coding"
-    ],
-    "createdAt": "2024-11-12T09:43:02.000Z",
-    "firstSeen": "2026-11-30",
-    "downloads": 17004,
-    "likes": 84,
-    "weightsEstimated": false,
-    "arch": {
-      "layers": 64,
-      "kvHeads": 8,
-      "headDim": 128,
-      "fullAttentionLayers": 64,
-      "slidingLayers": 0,
-      "slidingWindow": null,
-      "linearLayers": 0,
-      "linearStateBytes": 0,
-      "linearStateApproximate": false,
-      "attention": "gqa",
-      "mlaBytesPerLayer": null,
-      "experts": null,
-      "expertsPerTok": null
-    },
-    "quants": [
-      {
-        "id": "Q8_0",
-        "bytes": 34820884832,
-        "estimated": false,
-        "quality": 84,
-        "bpw": 8.5
-      },
-      {
-        "id": "Q6_K",
-        "bytes": 26886154592,
-        "estimated": false,
-        "quality": 72,
-        "bpw": 6.56
-      },
-      {
-        "id": "Q5_K_M",
-        "bytes": 23262157152,
-        "estimated": false,
-        "quality": 64,
-        "bpw": 5.7
-      },
-      {
-        "id": "Q4_K_M",
-        "bytes": 19851336032,
-        "estimated": false,
-        "quality": 52,
-        "bpw": 4.85
-      },
-      {
-        "id": "Q3_K_M",
-        "bytes": 15935048032,
-        "estimated": false,
-        "quality": 34,
-        "bpw": 3.9
-      },
-      {
-        "id": "Q2_K",
-        "bytes": 12313098592,
-        "estimated": false,
-        "quality": 20,
-        "bpw": 3.35
-      }
-    ],
-    "ollama": "qwen2.5",
-    "description": "Qwen2.5 Coder 32B Instruct 128K is a 32.8B dense qwen2 model from unsloth. Configured context length is 131,072 tokens. License: apache-2.0. Quant sizes are the GGUF file bytes published on Hugging Face when a file exists.",
-    "sources": {
-      "gguf": "https://huggingface.co/unsloth/Qwen2.5-Coder-32B-Instruct-128K-GGUF",
-      "config": "https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct"
-    },
-    "downloadRank": 122
+    "downloadRank": 125
   },
   {
     "id": "unsloth/LFM2.5-VL-3B-GGUF",
@@ -22028,7 +22365,7 @@
       "gguf": "https://huggingface.co/unsloth/LFM2.5-VL-3B-GGUF",
       "config": "https://huggingface.co/LiquidAI/LFM2.5-VL-3B"
     },
-    "downloadRank": 123
+    "downloadRank": 126
   },
   {
     "id": "unsloth/GLM-4.6V-GGUF",
@@ -22245,7 +22582,7 @@
       "gguf": "https://huggingface.co/unsloth/GLM-4.6V-GGUF",
       "config": "https://huggingface.co/zai-org/GLM-4.6V"
     },
-    "downloadRank": 124
+    "downloadRank": 127
   },
   {
     "id": "unsloth/GLM-4-32B-0414-GGUF",
@@ -22461,7 +22798,7 @@
       "gguf": "https://huggingface.co/unsloth/GLM-4-32B-0414-GGUF",
       "config": "https://huggingface.co/unsloth/GLM-4-32B-0414-GGUF"
     },
-    "downloadRank": 125
+    "downloadRank": 128
   },
   {
     "id": "unsloth/granite-4.0-h-tiny-GGUF",
@@ -22677,7 +23014,7 @@
       "gguf": "https://huggingface.co/unsloth/granite-4.0-h-tiny-GGUF",
       "config": "https://huggingface.co/ibm-granite/granite-4.0-h-tiny"
     },
-    "downloadRank": 126
+    "downloadRank": 129
   },
   {
     "id": "unsloth/DeepSeek-R1-Zero-GGUF",
@@ -22753,7 +23090,7 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-R1-Zero-GGUF",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Zero"
     },
-    "downloadRank": 127
+    "downloadRank": 130
   },
   {
     "id": "unsloth/SmolLM3-3B-GGUF",
@@ -22956,42 +23293,43 @@
       "gguf": "https://huggingface.co/unsloth/SmolLM3-3B-GGUF",
       "config": "https://huggingface.co/HuggingFaceTB/SmolLM3-3B"
     },
-    "downloadRank": 128
+    "downloadRank": 131
   },
   {
-    "id": "unsloth/MiniMax-M2.7-GGUF",
-    "slug": "minimax-m2-7",
-    "name": "MiniMax M2.7",
+    "id": "unsloth/Qwen4-35B-A3B-GGUF",
+    "slug": "qwen4-35b-a3b",
+    "name": "Qwen4 35B A3B",
     "author": "unsloth",
-    "baseModel": "MiniMaxAI/MiniMax-M2.7",
-    "dedupeKey": "minimaxai/minimax-m2.7",
-    "paramsB": 228.69,
-    "activeParamsB": 10,
+    "baseModel": "Qwen/Qwen4-35B-A3B",
+    "dedupeKey": "qwen/qwen4-35b-a3b",
+    "paramsB": 56.377,
+    "activeParamsB": 3.0,
     "activeParamsEstimated": false,
     "moe": true,
-    "architecture": "minimax-m2",
-    "license": "other",
-    "contextLength": 196608,
-    "vision": false,
+    "architecture": "qwen4exp",
+    "license": "apache-2.0",
+    "contextLength": 1048576,
+    "vision": true,
     "useCases": [
+      "vision",
       "chat"
     ],
-    "createdAt": "2026-04-11T23:31:02.000Z",
-    "firstSeen": "2026-11-15",
-    "downloads": 14016,
-    "likes": 223,
+    "createdAt": "2026-12-03T04:11:31.000Z",
+    "firstSeen": "2026-12-04",
+    "downloads": 0,
+    "likes": 1324,
     "weightsEstimated": false,
     "arch": {
-      "layers": 62,
-      "kvHeads": 8,
-      "headDim": 128,
-      "fullAttentionLayers": 62,
+      "layers": 40,
+      "kvHeads": 2,
+      "headDim": 256,
+      "fullAttentionLayers": 10,
       "slidingLayers": 0,
       "slidingWindow": null,
-      "linearLayers": 0,
-      "linearStateBytes": 0,
+      "linearLayers": 30,
+      "linearStateBytes": 31457280,
       "linearStateApproximate": false,
-      "attention": "gqa",
+      "attention": "hybrid",
       "mlaBytesPerLayer": null,
       "experts": 256,
       "expertsPerTok": 8
@@ -22999,158 +23337,158 @@
     "quants": [
       {
         "id": "BF16",
-        "bytes": 457487024928,
+        "bytes": 112810988000,
         "estimated": false,
         "quality": 98,
         "bpw": 16.0
       },
       {
         "id": "UD-Q8_K_XL",
-        "bytes": 246575546912,
+        "bytes": 62290657568,
         "estimated": false,
         "quality": 86,
         "bpw": 8.5
       },
       {
         "id": "Q8_0",
-        "bytes": 243136872992,
+        "bytes": 59993231392,
         "estimated": false,
         "quality": 84,
         "bpw": 8.5
       },
       {
         "id": "UD-Q6_K_XL",
-        "bytes": 207445443072,
+        "bytes": 52211487008,
         "estimated": false,
         "quality": 77,
         "bpw": 6.8
       },
       {
         "id": "UD-Q6_K",
-        "bytes": 188060778912,
+        "bytes": 50947469600,
         "estimated": false,
         "quality": 74,
         "bpw": 6.56
       },
       {
         "id": "UD-Q5_K_XL",
-        "bytes": 169441903040,
+        "bytes": 43198980896,
         "estimated": false,
         "quality": 67,
         "bpw": 5.8
       },
       {
         "id": "UD-Q5_K_M",
-        "bytes": 168828486080,
+        "bytes": 42378167072,
         "estimated": false,
         "quality": 66,
         "bpw": 5.7
       },
       {
         "id": "UD-Q5_K_S",
-        "bytes": 159042126272,
+        "bytes": 41258550048,
         "estimated": false,
         "quality": 62,
         "bpw": 5.5
       },
       {
         "id": "UD-Q4_K_XL",
-        "bytes": 140781175136,
+        "bytes": 36239364384,
         "estimated": false,
         "quality": 55,
         "bpw": 4.95
       },
       {
         "id": "UD-Q4_K_M",
-        "bytes": 140169905504,
+        "bytes": 35184587040,
         "estimated": false,
         "quality": 54,
         "bpw": 4.85
       },
       {
         "id": "UD-Q4_K_S",
-        "bytes": 130959213888,
+        "bytes": 34175766816,
         "estimated": false,
         "quality": 49,
         "bpw": 4.6
       },
       {
         "id": "UD-IQ4_XS",
-        "bytes": 108413781312,
+        "bytes": 32036540704,
         "estimated": false,
         "quality": 46,
         "bpw": 4.25
       },
       {
         "id": "IQ4_NL",
-        "bytes": 110754202912,
+        "bytes": 33102024992,
         "estimated": false,
         "quality": 46,
         "bpw": 4.5
       },
       {
         "id": "UD-Q3_K_XL",
-        "bytes": 101939873056,
+        "bytes": 30881001760,
         "estimated": false,
         "quality": 36,
         "bpw": 3.9
       },
       {
-        "id": "Q3_K_M",
-        "bytes": 101243668768,
-        "estimated": false,
-        "quality": 34,
-        "bpw": 3.9
-      },
-      {
         "id": "UD-IQ3_S",
-        "bytes": 83614320800,
+        "bytes": 29809193248,
         "estimated": false,
         "quality": 32,
         "bpw": 3.5
       },
       {
-        "id": "Q3_K_S",
-        "bytes": 93637298368,
-        "estimated": false,
-        "quality": 28,
-        "bpw": 3.5
-      },
-      {
         "id": "UD-IQ3_XXS",
-        "bytes": 80103688384,
+        "bytes": 28735222048,
         "estimated": false,
         "quality": 26,
         "bpw": 3.2
       },
       {
         "id": "UD-Q2_K_XL",
-        "bytes": 75284267200,
+        "bytes": 27681796384,
         "estimated": false,
         "quality": 22,
         "bpw": 3.35
       },
       {
+        "id": "UD-IQ2_S",
+        "bytes": 25540333856,
+        "estimated": false,
+        "quality": 16,
+        "bpw": 2.6
+      },
+      {
         "id": "UD-IQ2_XXS",
-        "bytes": 65381613760,
+        "bytes": 23396782368,
         "estimated": false,
         "quality": 13,
         "bpw": 2.2
       },
       {
         "id": "UD-IQ1_M",
-        "bytes": 60700770496,
+        "bytes": 22346076448,
         "estimated": false,
         "quality": 10,
         "bpw": 2.0
+      },
+      {
+        "id": "UD-IQ1_S",
+        "bytes": 21272334624,
+        "estimated": false,
+        "quality": 8,
+        "bpw": 1.7
       }
     ],
-    "ollama": null,
-    "description": "MiniMax M2.7 is a 228.7B mixture-of-experts minimax-m2 model from unsloth, with about 10.0B parameters active per token. Configured context length is 196,608 tokens. License: other. Quant sizes are the GGUF file bytes published on Hugging Face when a file exists.",
+    "ollama": "qwen4",
+    "description": "Qwen4 35B A3B is a 56.4B mixture-of-experts qwen4exp model from unsloth, with about 3.0B parameters active per token. Configured context length is 1,048,576 tokens. License: apache-2.0. Quant sizes are the GGUF file bytes published on Hugging Face when a file exists.",
     "sources": {
-      "gguf": "https://huggingface.co/unsloth/MiniMax-M2.7-GGUF",
-      "config": "https://huggingface.co/MiniMaxAI/MiniMax-M2.7"
+      "gguf": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "config": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
-    "downloadRank": 129
+    "downloadRank": 132
   }
 ]
