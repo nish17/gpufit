@@ -1,14 +1,13 @@
 {
-  "generatedAt": "2026-12-04T21:06:16.166138+00:00",
-  "modelCount": 132,
-  "withRealQuants": 131,
+  "generatedAt": "2026-12-05T08:02:18.859907+00:00",
+  "modelCount": 129,
+  "withRealQuants": 128,
   "attempts": 380,
-  "candidateCount": 508,
+  "candidateCount": 516,
   "newRepoIds": [
-    "tencent/Hy-MT2-1.8B-GGUF",
-    "LiquidAI/LFM3-Omni-2B-GGUF",
-    "ukisai/Swift-Qwen3.8-27B-GGUF",
-    "unsloth/Qwen4-35B-A3B-GGUF"
+    "bartowski/HuggingFaceTB_SmolLM3-3B-GGUF",
+    "unsloth/DeepSeek-V3-0324-GGUF-UD",
+    "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
   ],
   "errorCount": 0,
   "errors": [],
