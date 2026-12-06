@@ -1,14 +1,10 @@
 {
-  "generatedAt": "2026-12-05T20:42:47.258824+00:00",
-  "modelCount": 132,
-  "withRealQuants": 131,
+  "generatedAt": "2026-12-06T07:49:04.776434+00:00",
+  "modelCount": 131,
+  "withRealQuants": 130,
   "attempts": 380,
-  "candidateCount": 509,
-  "newRepoIds": [
-    "ukisai/Swift-Qwen3.8-27B-GGUF",
-    "tencent/Hy-MT2-1.8B-GGUF",
-    "unsloth/DeepSeek-R1-Zero-GGUF"
-  ],
+  "candidateCount": 494,
+  "newRepoIds": [],
   "errorCount": 0,
   "errors": [],
   "hfTokenUsed": false,
