@@ -1,15 +1,10 @@
 {
-  "generatedAt": "2026-12-06T20:44:40.828310+00:00",
-  "modelCount": 134,
-  "withRealQuants": 133,
+  "generatedAt": "2026-12-07T08:28:11.351940+00:00",
+  "modelCount": 130,
+  "withRealQuants": 129,
   "attempts": 380,
-  "candidateCount": 507,
-  "newRepoIds": [
-    "unsloth/Mistral-Medium-3.5-128B-GGUF",
-    "unsloth/GLM-4-9B-0414-GGUF",
-    "unsloth/DeepSeek-V3.1-GGUF",
-    "bartowski/Gryphe_Qwen4-35B-A3B-StyleTune-GGUF"
-  ],
+  "candidateCount": 512,
+  "newRepoIds": [],
   "errorCount": 0,
   "errors": [],
   "hfTokenUsed": false,
