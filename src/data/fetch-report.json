@@ -1,15 +1,11 @@
 {
-  "generatedAt": "2026-12-08T02:15:38.860210+00:00",
-  "modelCount": 133,
-  "withRealQuants": 132,
+  "generatedAt": "2026-12-08T18:42:37.630851+00:00",
+  "modelCount": 132,
+  "withRealQuants": 131,
   "attempts": 380,
-  "candidateCount": 512,
+  "candidateCount": 518,
   "newRepoIds": [
-    "empero-ai/Qwen3.8-9B-Distill-GGUF",
-    "jialinyyzz/humanizer",
-    "ukisai/Swift-Qwen3.8-27B-GGUF",
-    "tencent/Hy-MT2-1.8B-GGUF",
-    "unsloth/granite-4.0-h-small-GGUF"
+    "bartowski/nokeepai_Qwen4-35B-A3B-Unbound-GGUF"
   ],
   "errorCount": 0,
   "errors": [],
