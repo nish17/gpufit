@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-09T11:40:13.706909+00:00",
-  "modelCount": 127,
-  "withRealQuants": 126,
+  "generatedAt": "2026-12-10T03:16:18.698907+00:00",
+  "modelCount": 134,
+  "withRealQuants": 133,
   "attempts": 380,
-  "candidateCount": 500,
+  "candidateCount": 491,
   "newRepoIds": [
-    "bartowski/Gryphe_Qwen4-35B-A3B-StyleTune-GGUF"
+    "empero-ai/Qwen3.8-4B-Distill-GGUF",
+    "jialinyyzz/humanizer",
+    "empero-ai/Qwen3.8-2B-Distill-GGUF",
+    "empero-ai/Qwen3.8-9B-Distill-GGUF",
+    "ukisai/Swift-Qwen3.8-27B-GGUF",
+    "tencent/Hy-MT2-1.8B-GGUF",
+    "bartowski/bottlecapai_ThinkingCap-Qwen4-35B-A3B-GGUF"
   ],
   "errorCount": 0,
   "errors": [],
