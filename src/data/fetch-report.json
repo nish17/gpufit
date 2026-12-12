@@ -1,15 +1,11 @@
 {
-  "generatedAt": "2026-12-11T15:23:05.289240+00:00",
-  "modelCount": 132,
-  "withRealQuants": 130,
+  "generatedAt": "2026-12-12T09:44:24.909305+00:00",
+  "modelCount": 126,
+  "withRealQuants": 125,
   "attempts": 380,
-  "candidateCount": 506,
+  "candidateCount": 509,
   "newRepoIds": [
-    "empero-ai/Qwen3.8-2B-Distill-GGUF",
-    "empero-ai/Qwen3.8-9B-Distill-GGUF",
-    "jialinyyzz/humanizer",
-    "antirez/deepseek-v4-gguf",
-    "bartowski/nokeepai_Qwen4-35B-A3B-Unbound-GGUF"
+    "unsloth/Apertus-70B-Instruct-2509-GGUF"
   ],
   "errorCount": 0,
   "errors": [],
