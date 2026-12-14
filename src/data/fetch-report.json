@@ -1,13 +1,11 @@
 {
-  "generatedAt": "2026-12-13T21:51:30.737311+00:00",
-  "modelCount": 137,
-  "withRealQuants": 136,
+  "generatedAt": "2026-12-14T14:23:56.501546+00:00",
+  "modelCount": 135,
+  "withRealQuants": 134,
   "attempts": 380,
-  "candidateCount": 508,
+  "candidateCount": 504,
   "newRepoIds": [
-    "bartowski/ukisai_Swift-Qwen4-35B-A3B-GGUF",
-    "unsloth/gpt-oss-safeguard-120b-GGUF",
-    "unsloth/MiniMax-M2.1-GGUF"
+    "unsloth/Qwen3-VL-32B-Instruct-1M-GGUF"
   ],
   "errorCount": 0,
   "errors": [],
