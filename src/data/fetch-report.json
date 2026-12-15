@@ -1,11 +1,13 @@
 {
-  "generatedAt": "2026-12-14T14:23:56.501546+00:00",
-  "modelCount": 135,
-  "withRealQuants": 134,
+  "generatedAt": "2026-12-15T14:11:09.559027+00:00",
+  "modelCount": 137,
+  "withRealQuants": 136,
   "attempts": 380,
-  "candidateCount": 504,
+  "candidateCount": 494,
   "newRepoIds": [
-    "unsloth/Qwen3-VL-32B-Instruct-1M-GGUF"
+    "tencent/Hy-MT2-7B-GGUF",
+    "unsloth/Qwen3-VL-235B-A22B-Instruct-1M-GGUF",
+    "unsloth/MiniMax-M2-GGUF"
   ],
   "errorCount": 0,
   "errors": [],
