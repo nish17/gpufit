@@ -1,16 +1,20 @@
 {
-  "generatedAt": "2026-12-17T13:21:03.600438+00:00",
-  "modelCount": 137,
-  "withRealQuants": 136,
+  "generatedAt": "2026-12-17T22:21:39.378046+00:00",
+  "modelCount": 141,
+  "withRealQuants": 139,
   "attempts": 380,
-  "candidateCount": 508,
+  "candidateCount": 505,
   "newRepoIds": [
-    "unsloth/GLM-4-9B-0414-GGUF"
+    "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+    "empero-ai/Qwen3.8-2B-Distill-GGUF",
+    "empero-ai/Qwen3.8-9B-Distill-GGUF",
+    "antirez/deepseek-v4.1-flash-gguf",
+    "jialinyyzz/humanizer"
   ],
   "errorCount": 0,
   "errors": [],
   "hfTokenUsed": false,
-  "ollamaLibraryCount": 281,
+  "ollamaLibraryCount": 282,
   "sources": [
     "https://huggingface.co/docs/hub/api",
     "https://ollama.com/library"
