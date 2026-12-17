@@ -1,18 +1,16 @@
 {
-  "generatedAt": "2026-12-16T21:19:40.892597+00:00",
+  "generatedAt": "2026-12-17T06:11:06.440432+00:00",
   "modelCount": 140,
   "withRealQuants": 139,
   "attempts": 380,
-  "candidateCount": 502,
+  "candidateCount": 504,
   "newRepoIds": [
-    "bartowski/GLM-5.3-Flash-BF16-GGUF",
-    "unsloth/Mistral-Medium-3.5-128B-GGUF",
-    "bartowski/molmoweb2_2B-GGUF"
+    "ukisai/Swift-Qwen3.8-27B-GGUF"
   ],
   "errorCount": 0,
   "errors": [],
   "hfTokenUsed": false,
-  "ollamaLibraryCount": 279,
+  "ollamaLibraryCount": 281,
   "sources": [
     "https://huggingface.co/docs/hub/api",
     "https://ollama.com/library"
