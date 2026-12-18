@@ -21,7 +21,7 @@
     "createdAt": "2026-12-03T04:11:31.000Z",
     "firstSeen": "2026-12-04",
     "downloads": 34959868,
-    "likes": 4244,
+    "likes": 4290,
     "weightsEstimated": false,
     "arch": {
       "layers": 40,
@@ -217,7 +217,7 @@
     "createdAt": "2026-08-13T08:28:40.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 9407256,
-    "likes": 6243,
+    "likes": 6242,
     "weightsEstimated": false,
     "arch": {
       "layers": 64,
@@ -441,7 +441,7 @@
     "createdAt": "2026-08-26T12:29:32.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 8830631,
-    "likes": 1898,
+    "likes": 1899,
     "weightsEstimated": false,
     "arch": {
       "layers": 48,
@@ -938,7 +938,7 @@
     "createdAt": "2026-02-28T14:04:29.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 3408365,
-    "likes": 1201,
+    "likes": 1204,
     "weightsEstimated": false,
     "arch": {
       "layers": 32,
@@ -1134,7 +1134,7 @@
     "createdAt": "2026-05-29T11:25:59.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 2256923,
-    "likes": 1012,
+    "likes": 1013,
     "weightsEstimated": false,
     "arch": {
       "layers": 48,
@@ -1903,7 +1903,7 @@
     "createdAt": "2026-12-07T23:56:07.000Z",
     "firstSeen": "2026-12-13",
     "downloads": 1635309,
-    "likes": 656,
+    "likes": 671,
     "weightsEstimated": false,
     "arch": {
       "layers": 40,
@@ -2419,7 +2419,7 @@
     "createdAt": "2026-08-31T23:57:36.000Z",
     "firstSeen": "2026-10-18",
     "downloads": 1207977,
-    "likes": 450,
+    "likes": 451,
     "weightsEstimated": true,
     "arch": {
       "layers": 40,
@@ -2816,7 +2816,7 @@
     "createdAt": "2026-04-01T14:42:04.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 1034305,
-    "likes": 725,
+    "likes": 727,
     "weightsEstimated": false,
     "arch": {
       "layers": 42,
@@ -3005,7 +3005,7 @@
     "createdAt": "2026-12-14T13:00:05.000Z",
     "firstSeen": "2026-12-17",
     "downloads": 1021422,
-    "likes": 377,
+    "likes": 406,
     "weightsEstimated": false,
     "arch": {
       "layers": 40,
@@ -3642,7 +3642,7 @@
     "createdAt": "2026-10-13T14:19:48.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 863020,
-    "likes": 135,
+    "likes": 136,
     "weightsEstimated": false,
     "arch": {
       "layers": 40,
@@ -6363,7 +6363,7 @@
     "createdAt": "2024-09-17T16:03:26.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 287311,
-    "likes": 83,
+    "likes": 84,
     "weightsEstimated": false,
     "arch": {
       "layers": 64,
@@ -6523,7 +6523,7 @@
     "createdAt": "2026-01-20T00:14:42.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 282821,
-    "likes": 758,
+    "likes": 757,
     "weightsEstimated": false,
     "arch": {
       "layers": 47,
@@ -11850,7 +11850,7 @@
     "createdAt": "2026-08-12T13:25:37.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 106986,
-    "likes": 139,
+    "likes": 140,
     "weightsEstimated": false,
     "arch": {
       "layers": 52,
@@ -18414,7 +18414,7 @@
     "createdAt": "2026-02-16T04:59:50.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 47620,
-    "likes": 256,
+    "likes": 257,
     "weightsEstimated": false,
     "arch": {
       "layers": 60,
@@ -18853,7 +18853,7 @@
     "createdAt": "2025-01-20T15:43:10.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 45023,
-    "likes": 177,
+    "likes": 178,
     "weightsEstimated": false,
     "arch": {
       "layers": 64,
