@@ -1,10 +1,13 @@
 {
-  "generatedAt": "2026-12-18T05:38:48.943986+00:00",
-  "modelCount": 141,
-  "withRealQuants": 139,
+  "generatedAt": "2026-12-18T13:02:34.677514+00:00",
+  "modelCount": 142,
+  "withRealQuants": 140,
   "attempts": 380,
-  "candidateCount": 501,
-  "newRepoIds": [],
+  "candidateCount": 514,
+  "newRepoIds": [
+    "ukisai/Swift-Qwen3.8-27B-GGUF",
+    "unsloth/Qwen3-VL-235B-A22B-Thinking-1M-GGUF"
+  ],
   "errorCount": 0,
   "errors": [],
   "hfTokenUsed": false,
