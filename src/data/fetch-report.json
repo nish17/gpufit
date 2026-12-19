@@ -1,14 +1,16 @@
 {
-  "generatedAt": "2026-12-19T05:30:11.683514+00:00",
-  "modelCount": 141,
-  "withRealQuants": 139,
+  "generatedAt": "2026-12-19T12:24:25.709055+00:00",
+  "modelCount": 137,
+  "withRealQuants": 135,
   "attempts": 380,
-  "candidateCount": 504,
-  "newRepoIds": [],
+  "candidateCount": 512,
+  "newRepoIds": [
+    "unsloth/NVIDIA-Nemotron-3-Super-120B-A12B-GGUF"
+  ],
   "errorCount": 0,
   "errors": [],
   "hfTokenUsed": false,
-  "ollamaLibraryCount": 283,
+  "ollamaLibraryCount": 284,
   "sources": [
     "https://huggingface.co/docs/hub/api",
     "https://ollama.com/library"
