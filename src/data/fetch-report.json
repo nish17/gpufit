@@ -1,11 +1,13 @@
 {
-  "generatedAt": "2026-12-19T12:24:25.709055+00:00",
-  "modelCount": 137,
-  "withRealQuants": 135,
+  "generatedAt": "2026-12-19T17:19:59.414545+00:00",
+  "modelCount": 140,
+  "withRealQuants": 138,
   "attempts": 380,
-  "candidateCount": 512,
+  "candidateCount": 511,
   "newRepoIds": [
-    "unsloth/NVIDIA-Nemotron-3-Super-120B-A12B-GGUF"
+    "empero-ai/Qwen3.8-2B-Distill-GGUF",
+    "empero-ai/Qwen3.8-9B-Distill-GGUF",
+    "ggml-org/NVIDIA-Nemotron-3.5-Decision-8B-GGUF"
   ],
   "errorCount": 0,
   "errors": [],
