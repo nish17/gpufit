@@ -1,13 +1,12 @@
 {
-  "generatedAt": "2026-12-19T17:19:59.414545+00:00",
-  "modelCount": 140,
-  "withRealQuants": 138,
+  "generatedAt": "2026-12-19T21:32:24.796656+00:00",
+  "modelCount": 141,
+  "withRealQuants": 139,
   "attempts": 380,
-  "candidateCount": 511,
+  "candidateCount": 498,
   "newRepoIds": [
-    "empero-ai/Qwen3.8-2B-Distill-GGUF",
-    "empero-ai/Qwen3.8-9B-Distill-GGUF",
-    "ggml-org/NVIDIA-Nemotron-3.5-Decision-8B-GGUF"
+    "jialinyyzz/humanizer",
+    "ukisai/Swift-Qwen3.8-27B-GGUF"
   ],
   "errorCount": 0,
   "errors": [],
