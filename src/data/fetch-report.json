@@ -1,12 +1,10 @@
 {
-  "generatedAt": "2026-12-20T12:32:45.371691+00:00",
-  "modelCount": 140,
-  "withRealQuants": 138,
+  "generatedAt": "2026-12-20T21:52:21.028233+00:00",
+  "modelCount": 139,
+  "withRealQuants": 137,
   "attempts": 380,
-  "candidateCount": 501,
-  "newRepoIds": [
-    "unsloth/GLM-4-9B-0414-GGUF"
-  ],
+  "candidateCount": 492,
+  "newRepoIds": [],
   "errorCount": 0,
   "errors": [],
   "hfTokenUsed": false,
