@@ -1,10 +1,12 @@
 {
-  "generatedAt": "2026-12-20T21:52:21.028233+00:00",
-  "modelCount": 139,
-  "withRealQuants": 137,
+  "generatedAt": "2026-12-21T05:56:56.664677+00:00",
+  "modelCount": 140,
+  "withRealQuants": 138,
   "attempts": 380,
-  "candidateCount": 492,
-  "newRepoIds": [],
+  "candidateCount": 506,
+  "newRepoIds": [
+    "jialinyyzz/humanizer"
+  ],
   "errorCount": 0,
   "errors": [],
   "hfTokenUsed": false,
