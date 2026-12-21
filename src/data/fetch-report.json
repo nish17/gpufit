@@ -1,11 +1,13 @@
 {
-  "generatedAt": "2026-12-21T05:56:56.664677+00:00",
-  "modelCount": 140,
-  "withRealQuants": 138,
+  "generatedAt": "2026-12-21T15:40:00.052600+00:00",
+  "modelCount": 137,
+  "withRealQuants": 136,
   "attempts": 380,
-  "candidateCount": 506,
+  "candidateCount": 512,
   "newRepoIds": [
-    "jialinyyzz/humanizer"
+    "bartowski/Mistral-Nemo-Instruct-2407-GGUF",
+    "unsloth/granite-4.0-h-tiny-GGUF",
+    "unsloth/MiniMax-M2.1-GGUF"
   ],
   "errorCount": 0,
   "errors": [],
