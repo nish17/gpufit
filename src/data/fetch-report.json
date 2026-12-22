@@ -1,13 +1,15 @@
 {
-  "generatedAt": "2026-12-21T15:40:00.052600+00:00",
-  "modelCount": 137,
-  "withRealQuants": 136,
+  "generatedAt": "2026-12-22T00:49:51.068108+00:00",
+  "modelCount": 142,
+  "withRealQuants": 140,
   "attempts": 380,
-  "candidateCount": 512,
+  "candidateCount": 507,
   "newRepoIds": [
-    "bartowski/Mistral-Nemo-Instruct-2407-GGUF",
-    "unsloth/granite-4.0-h-tiny-GGUF",
-    "unsloth/MiniMax-M2.1-GGUF"
+    "empero-ai/Qwen3.8-4B-Distill-GGUF",
+    "antirez/deepseek-v4.1-flash-gguf",
+    "empero-ai/Qwen3.8-2B-Distill-GGUF",
+    "empero-ai/Qwen3.8-9B-Distill-GGUF",
+    "empero-ai/Qwen3.8-35B-A3B-Distill-GGUF"
   ],
   "errorCount": 0,
   "errors": [],
