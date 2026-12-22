@@ -1,14 +1,10 @@
 {
-  "generatedAt": "2026-12-22T14:19:58.733323+00:00",
-  "modelCount": 142,
-  "withRealQuants": 140,
+  "generatedAt": "2026-12-22T23:24:34.113318+00:00",
+  "modelCount": 141,
+  "withRealQuants": 139,
   "attempts": 380,
-  "candidateCount": 504,
-  "newRepoIds": [
-    "jialinyyzz/humanizer",
-    "unsloth/Ministral-3-3B-Reasoning-2512-GGUF",
-    "unsloth/Qwen2.5-Coder-3B-Instruct-GGUF"
-  ],
+  "candidateCount": 512,
+  "newRepoIds": [],
   "errorCount": 0,
   "errors": [],
   "hfTokenUsed": false,
