@@ -1,15 +1,13 @@
 {
-  "generatedAt": "2026-12-22T00:49:51.068108+00:00",
+  "generatedAt": "2026-12-22T14:19:58.733323+00:00",
   "modelCount": 142,
   "withRealQuants": 140,
   "attempts": 380,
-  "candidateCount": 507,
+  "candidateCount": 504,
   "newRepoIds": [
-    "empero-ai/Qwen3.8-4B-Distill-GGUF",
-    "antirez/deepseek-v4.1-flash-gguf",
-    "empero-ai/Qwen3.8-2B-Distill-GGUF",
-    "empero-ai/Qwen3.8-9B-Distill-GGUF",
-    "empero-ai/Qwen3.8-35B-A3B-Distill-GGUF"
+    "jialinyyzz/humanizer",
+    "unsloth/Ministral-3-3B-Reasoning-2512-GGUF",
+    "unsloth/Qwen2.5-Coder-3B-Instruct-GGUF"
   ],
   "errorCount": 0,
   "errors": [],
