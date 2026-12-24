@@ -1,14 +1,10 @@
 {
-  "generatedAt": "2026-12-23T23:10:17.549936+00:00",
-  "modelCount": 140,
-  "withRealQuants": 138,
+  "generatedAt": "2026-12-24T06:23:01.005763+00:00",
+  "modelCount": 136,
+  "withRealQuants": 134,
   "attempts": 380,
-  "candidateCount": 514,
-  "newRepoIds": [
-    "empero-ai/Qwen3.8-9B-Distill-GGUF",
-    "empero-ai/Qwen3.8-2B-Distill-GGUF",
-    "empero-ai/Qwen3.8-35B-A3B-Distill-GGUF"
-  ],
+  "candidateCount": 519,
+  "newRepoIds": [],
   "errorCount": 0,
   "errors": [],
   "hfTokenUsed": false,
