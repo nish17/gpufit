@@ -1,13 +1,11 @@
 {
-  "generatedAt": "2026-12-24T14:11:18.158566+00:00",
-  "modelCount": 139,
-  "withRealQuants": 137,
+  "generatedAt": "2026-12-24T23:08:25.644158+00:00",
+  "modelCount": 140,
+  "withRealQuants": 138,
   "attempts": 380,
-  "candidateCount": 503,
+  "candidateCount": 518,
   "newRepoIds": [
-    "empero-ai/Qwen3.8-9B-Distill-GGUF",
-    "empero-ai/Qwen3.8-2B-Distill-GGUF",
-    "empero-ai/Qwen3.8-35B-A3B-Distill-GGUF"
+    "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
   ],
   "errorCount": 0,
   "errors": [],
