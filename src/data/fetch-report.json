@@ -1,12 +1,10 @@
 {
-  "generatedAt": "2026-12-24T23:08:25.644158+00:00",
-  "modelCount": 140,
-  "withRealQuants": 138,
+  "generatedAt": "2026-12-25T06:17:06.653930+00:00",
+  "modelCount": 134,
+  "withRealQuants": 133,
   "attempts": 380,
-  "candidateCount": 518,
-  "newRepoIds": [
-    "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
-  ],
+  "candidateCount": 517,
+  "newRepoIds": [],
   "errorCount": 0,
   "errors": [],
   "hfTokenUsed": false,
