@@ -21,7 +21,7 @@
     "createdAt": "2026-12-03T04:11:31.000Z",
     "firstSeen": "2026-12-04",
     "downloads": 44439967,
-    "likes": 4810,
+    "likes": 4823,
     "weightsEstimated": false,
     "arch": {
       "layers": 40,
@@ -217,7 +217,7 @@
     "createdAt": "2026-08-26T12:29:32.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 9692860,
-    "likes": 1910,
+    "likes": 1911,
     "weightsEstimated": false,
     "arch": {
       "layers": 48,
@@ -343,7 +343,7 @@
     "createdAt": "2026-08-13T08:28:40.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 8276511,
-    "likes": 6248,
+    "likes": 6249,
     "weightsEstimated": false,
     "arch": {
       "layers": 64,
@@ -1239,7 +1239,7 @@
     "createdAt": "2026-03-02T05:46:32.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 2457681,
-    "likes": 686,
+    "likes": 688,
     "weightsEstimated": false,
     "arch": {
       "layers": 32,
@@ -1624,7 +1624,7 @@
     "createdAt": "2026-09-21T22:09:46.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 2373707,
-    "likes": 213,
+    "likes": 214,
     "weightsEstimated": false,
     "arch": {
       "layers": 32,
@@ -2008,7 +2008,7 @@
     "createdAt": "2026-12-14T13:00:05.000Z",
     "firstSeen": "2026-12-17",
     "downloads": 2102519,
-    "likes": 731,
+    "likes": 732,
     "weightsEstimated": false,
     "arch": {
       "layers": 40,
@@ -2463,7 +2463,7 @@
     "createdAt": "2026-02-28T14:04:40.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 1495748,
-    "likes": 209,
+    "likes": 211,
     "weightsEstimated": false,
     "arch": {
       "layers": 24,
@@ -2917,7 +2917,7 @@
     "createdAt": "2026-08-31T23:57:36.000Z",
     "firstSeen": "2026-10-18",
     "downloads": 1266082,
-    "likes": 456,
+    "likes": 455,
     "weightsEstimated": true,
     "arch": {
       "layers": 40,
@@ -4407,6 +4407,91 @@
     "downloadRank": 29
   },
   {
+    "id": "empero-ai/Qwen3.8-2B-Distill-GGUF",
+    "slug": "qwen3-8-2b-distill",
+    "name": "Qwen3.8 2B Distill",
+    "author": "empero-ai",
+    "baseModel": "empero-ai/Qwen3.8-2B",
+    "dedupeKey": "empero-ai/qwen3.8-2b",
+    "paramsB": 1.943,
+    "activeParamsB": null,
+    "activeParamsEstimated": false,
+    "moe": false,
+    "architecture": "qwen35",
+    "license": "apache-2.0",
+    "contextLength": 262144,
+    "vision": true,
+    "useCases": [
+      "vision",
+      "small",
+      "chat"
+    ],
+    "createdAt": "2026-08-15T18:08:46.000Z",
+    "firstSeen": "2026-12-26",
+    "downloads": 749350,
+    "likes": 191,
+    "weightsEstimated": false,
+    "arch": {
+      "layers": 24,
+      "kvHeads": 2,
+      "headDim": 256,
+      "fullAttentionLayers": 6,
+      "slidingLayers": 0,
+      "slidingWindow": null,
+      "linearLayers": 18,
+      "linearStateBytes": 9437184,
+      "linearStateApproximate": false,
+      "attention": "hybrid",
+      "mlaBytesPerLayer": null,
+      "experts": null,
+      "expertsPerTok": null
+    },
+    "quants": [
+      {
+        "id": "BF16",
+        "bytes": 3897387392,
+        "estimated": false,
+        "quality": 98,
+        "bpw": 16.0
+      },
+      {
+        "id": "Q8_0",
+        "bytes": 2076674432,
+        "estimated": false,
+        "quality": 84,
+        "bpw": 8.5
+      },
+      {
+        "id": "Q6_K",
+        "bytes": 1606323584,
+        "estimated": false,
+        "quality": 72,
+        "bpw": 6.56
+      },
+      {
+        "id": "Q5_K_M",
+        "bytes": 1454786944,
+        "estimated": false,
+        "quality": 64,
+        "bpw": 5.7
+      },
+      {
+        "id": "Q4_K_M",
+        "bytes": 1312164224,
+        "estimated": false,
+        "quality": 52,
+        "bpw": 4.85
+      }
+    ],
+    "ollama": "qwen3.8",
+    "description": "Qwen3.8 2B Distill is a 1.94B dense qwen35 model from empero-ai. Configured context length is 262,144 tokens. License: apache-2.0. Quant sizes are the GGUF file bytes published on Hugging Face when a file exists.",
+    "sources": {
+      "gguf": "https://huggingface.co/empero-ai/Qwen3.8-2B-Distill-GGUF",
+      "config": "https://huggingface.co/empero-ai/Qwen3.8-2B"
+    },
+    "downloadRank": 30
+  },
+  {
     "id": "unsloth/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF",
     "slug": "nvidia-nemotron-3-5-bolt-e4b",
     "name": "NVIDIA Nemotron 3.5 Bolt E4B",
@@ -4509,7 +4594,119 @@
       "gguf": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF",
       "config": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
     },
-    "downloadRank": 30
+    "downloadRank": 31
+  },
+  {
+    "id": "empero-ai/Qwen3.8-35B-A3B-Distill-GGUF",
+    "slug": "qwen3-8-35b-a3b-distill",
+    "name": "Qwen3.8 35B A3B Distill",
+    "author": "empero-ai",
+    "baseModel": "empero-ai/Qwen3.8-35B-A3B-Distill",
+    "dedupeKey": "empero-ai/qwen3.8-35b-a3b-distill",
+    "paramsB": 35.505,
+    "activeParamsB": 3.0,
+    "activeParamsEstimated": false,
+    "moe": true,
+    "architecture": "qwen35moe",
+    "license": "apache-2.0",
+    "contextLength": 262144,
+    "vision": true,
+    "useCases": [
+      "vision",
+      "chat"
+    ],
+    "createdAt": "2026-09-16T18:58:46.000Z",
+    "firstSeen": "2026-12-26",
+    "downloads": 657499,
+    "likes": 293,
+    "weightsEstimated": false,
+    "arch": {
+      "layers": 40,
+      "kvHeads": 2,
+      "headDim": 256,
+      "fullAttentionLayers": 10,
+      "slidingLayers": 0,
+      "slidingWindow": null,
+      "linearLayers": 30,
+      "linearStateBytes": 31457280,
+      "linearStateApproximate": false,
+      "attention": "hybrid",
+      "mlaBytesPerLayer": null,
+      "experts": 256,
+      "expertsPerTok": 8
+    },
+    "quants": [
+      {
+        "id": "BF16",
+        "bytes": 71066994688,
+        "estimated": false,
+        "quality": 98,
+        "bpw": 16.0
+      },
+      {
+        "id": "Q8_0",
+        "bytes": 37802149536,
+        "estimated": false,
+        "quality": 84,
+        "bpw": 8.5
+      },
+      {
+        "id": "Q6_K",
+        "bytes": 29208731296,
+        "estimated": false,
+        "quality": 72,
+        "bpw": 6.56
+      },
+      {
+        "id": "Q5_K_M",
+        "bytes": 25347532448,
+        "estimated": false,
+        "quality": 64,
+        "bpw": 5.7
+      },
+      {
+        "id": "Q4_K_M",
+        "bytes": 21713462944,
+        "estimated": false,
+        "quality": 52,
+        "bpw": 4.85
+      },
+      {
+        "id": "IQ4_XS",
+        "bytes": 19627788160,
+        "estimated": false,
+        "quality": 44,
+        "bpw": 4.25
+      },
+      {
+        "id": "Q3_K_M",
+        "bytes": 17663774592,
+        "estimated": false,
+        "quality": 34,
+        "bpw": 3.9
+      },
+      {
+        "id": "IQ3_M",
+        "bytes": 16339529600,
+        "estimated": false,
+        "quality": 33,
+        "bpw": 3.7
+      },
+      {
+        "id": "Q2_K",
+        "bytes": 13838604160,
+        "estimated": false,
+        "quality": 20,
+        "bpw": 3.35
+      }
+    ],
+    "ollama": "qwen3.8",
+    "description": "Qwen3.8 35B A3B Distill is a 35.5B mixture-of-experts qwen35moe model from empero-ai, with about 3.0B parameters active per token. Configured context length is 262,144 tokens. License: apache-2.0. Quant sizes are the GGUF file bytes published on Hugging Face when a file exists.",
+    "sources": {
+      "gguf": "https://huggingface.co/empero-ai/Qwen3.8-35B-A3B-Distill-GGUF",
+      "config": "https://huggingface.co/empero-ai/Qwen3.8-35B-A3B-Distill"
+    },
+    "downloadRank": 32
   },
   {
     "id": "unsloth/Phi-4-mini-instruct-GGUF",
@@ -4607,7 +4804,7 @@
       "gguf": "https://huggingface.co/unsloth/Phi-4-mini-instruct-GGUF",
       "config": "https://huggingface.co/microsoft/Phi-4-mini-instruct"
     },
-    "downloadRank": 31
+    "downloadRank": 33
   },
   {
     "id": "unsloth/gpt-oss-20b-GGUF",
@@ -4725,7 +4922,7 @@
       "gguf": "https://huggingface.co/unsloth/gpt-oss-20b-GGUF",
       "config": "https://huggingface.co/openai/gpt-oss-20b"
     },
-    "downloadRank": 32
+    "downloadRank": 34
   },
   {
     "id": "unsloth/Qwen3.5-35B-A3B-GGUF",
@@ -4921,7 +5118,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3.5-35B-A3B-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B"
     },
-    "downloadRank": 33
+    "downloadRank": 35
   },
   {
     "id": "unsloth/Qwen3-0.6B-GGUF",
@@ -5138,7 +5335,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-0.6B-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-0.6B"
     },
-    "downloadRank": 34
+    "downloadRank": 36
   },
   {
     "id": "unsloth/GLM-5.3-GGUF",
@@ -5263,7 +5460,7 @@
       "gguf": "https://huggingface.co/unsloth/GLM-5.3-GGUF",
       "config": "https://huggingface.co/zai-org/GLM-5.3"
     },
-    "downloadRank": 35
+    "downloadRank": 37
   },
   {
     "id": "unsloth/Qwen3.6-27B-GGUF",
@@ -5459,7 +5656,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3.6-27B-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3.6-27B"
     },
-    "downloadRank": 36
+    "downloadRank": 38
   },
   {
     "id": "unsloth/Qwen3.5-27B-GGUF",
@@ -5655,7 +5852,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3.5-27B-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3.5-27B"
     },
-    "downloadRank": 37
+    "downloadRank": 39
   },
   {
     "id": "unsloth/Qwen3-VL-8B-Instruct-GGUF",
@@ -5679,7 +5876,7 @@
     "createdAt": "2025-10-30T22:12:44.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 405065,
-    "likes": 112,
+    "likes": 113,
     "weightsEstimated": false,
     "arch": {
       "layers": 36,
@@ -5872,7 +6069,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-VL-8B-Instruct-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct"
     },
-    "downloadRank": 38
+    "downloadRank": 40
   },
   {
     "id": "unsloth/Qwen3-Coder-Next-GGUF",
@@ -6137,7 +6334,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-Coder-Next-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-Coder-Next"
     },
-    "downloadRank": 39
+    "downloadRank": 41
   },
   {
     "id": "bartowski/Qwen2.5-7B-Instruct-GGUF",
@@ -6283,7 +6480,7 @@
       "gguf": "https://huggingface.co/bartowski/Qwen2.5-7B-Instruct-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct"
     },
-    "downloadRank": 40
+    "downloadRank": 42
   },
   {
     "id": "unsloth/Qwen2.5-VL-7B-Instruct-GGUF",
@@ -6500,7 +6697,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen2.5-VL-7B-Instruct-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct"
     },
-    "downloadRank": 41
+    "downloadRank": 43
   },
   {
     "id": "unsloth/Qwen3-VL-2B-Instruct-GGUF",
@@ -6718,7 +6915,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-VL-2B-Instruct-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct"
     },
-    "downloadRank": 42
+    "downloadRank": 44
   },
   {
     "id": "unsloth/Qwen3-8B-GGUF",
@@ -6927,7 +7124,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-8B-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-8B"
     },
-    "downloadRank": 43
+    "downloadRank": 45
   },
   {
     "id": "unsloth/GLM-4.7-Flash-GGUF",
@@ -7143,7 +7340,7 @@
       "gguf": "https://huggingface.co/unsloth/GLM-4.7-Flash-GGUF",
       "config": "https://huggingface.co/zai-org/GLM-4.7-Flash"
     },
-    "downloadRank": 44
+    "downloadRank": 46
   },
   {
     "id": "unsloth/Qwen3-30B-A3B-Instruct-2507-GGUF",
@@ -7359,7 +7556,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-30B-A3B-Instruct-2507-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507"
     },
-    "downloadRank": 45
+    "downloadRank": 47
   },
   {
     "id": "unsloth/Qwen3-VL-4B-Instruct-GGUF",
@@ -7576,7 +7773,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-VL-4B-Instruct-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct"
     },
-    "downloadRank": 46
+    "downloadRank": 48
   },
   {
     "id": "unsloth/DeepSeek-R1-Distill-Qwen-1.5B-GGUF",
@@ -7730,7 +7927,7 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-1.5B-GGUF",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B"
     },
-    "downloadRank": 47
+    "downloadRank": 49
   },
   {
     "id": "unsloth/GLM-4.5-Air-GGUF",
@@ -7946,7 +8143,7 @@
       "gguf": "https://huggingface.co/unsloth/GLM-4.5-Air-GGUF",
       "config": "https://huggingface.co/zai-org/GLM-4.5-Air"
     },
-    "downloadRank": 48
+    "downloadRank": 50
   },
   {
     "id": "unsloth/DeepSeek-R1-Distill-Qwen-14B-GGUF",
@@ -8043,7 +8240,7 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-14B-GGUF",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B"
     },
-    "downloadRank": 49
+    "downloadRank": 51
   },
   {
     "id": "unsloth/DeepSeek-R1-Distill-Qwen-7B-GGUF",
@@ -8140,7 +8337,7 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-7B-GGUF",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B"
     },
-    "downloadRank": 50
+    "downloadRank": 52
   },
   {
     "id": "unsloth/Qwen3-Next-80B-A3B-Instruct-GGUF",
@@ -8356,7 +8553,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-Next-80B-A3B-Instruct-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct"
     },
-    "downloadRank": 51
+    "downloadRank": 53
   },
   {
     "id": "unsloth/MiniMax-M2-GGUF",
@@ -8572,7 +8769,7 @@
       "gguf": "https://huggingface.co/unsloth/MiniMax-M2-GGUF",
       "config": "https://huggingface.co/MiniMaxAI/MiniMax-M2"
     },
-    "downloadRank": 52
+    "downloadRank": 54
   },
   {
     "id": "unsloth/gemma-3-4b-it-GGUF",
@@ -8790,7 +8987,7 @@
       "gguf": "https://huggingface.co/unsloth/gemma-3-4b-it-GGUF",
       "config": "https://huggingface.co/unsloth/gemma-3-4b-it-GGUF"
     },
-    "downloadRank": 53
+    "downloadRank": 55
   },
   {
     "id": "unsloth/gpt-oss-120b-GGUF",
@@ -8901,7 +9098,7 @@
       "gguf": "https://huggingface.co/unsloth/gpt-oss-120b-GGUF",
       "config": "https://huggingface.co/openai/gpt-oss-120b"
     },
-    "downloadRank": 54
+    "downloadRank": 56
   },
   {
     "id": "unsloth/DeepSeek-R1-GGUF-UD",
@@ -9082,7 +9279,7 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-R1-GGUF-UD",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-R1"
     },
-    "downloadRank": 55
+    "downloadRank": 57
   },
   {
     "id": "unsloth/Qwen2.5-VL-3B-Instruct-GGUF",
@@ -9300,7 +9497,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen2.5-VL-3B-Instruct-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct"
     },
-    "downloadRank": 56
+    "downloadRank": 58
   },
   {
     "id": "unsloth/Devstral-Small-2-24B-Instruct-2512-GGUF",
@@ -9517,7 +9714,7 @@
       "gguf": "https://huggingface.co/unsloth/Devstral-Small-2-24B-Instruct-2512-GGUF",
       "config": "https://huggingface.co/mistralai/Devstral-Small-2-24B-Instruct-2512"
     },
-    "downloadRank": 57
+    "downloadRank": 59
   },
   {
     "id": "unsloth/Mistral-Small-3.2-24B-Instruct-2506-GGUF",
@@ -9734,7 +9931,7 @@
       "gguf": "https://huggingface.co/unsloth/Mistral-Small-3.2-24B-Instruct-2506-GGUF",
       "config": "https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506"
     },
-    "downloadRank": 58
+    "downloadRank": 60
   },
   {
     "id": "unsloth/gemma-4-E4B-it-qat-GGUF",
@@ -9797,7 +9994,7 @@
       "gguf": "https://huggingface.co/unsloth/gemma-4-E4B-it-qat-GGUF",
       "config": "https://huggingface.co/google/gemma-4-E4B-it-qat-q4_0-unquantized"
     },
-    "downloadRank": 59
+    "downloadRank": 61
   },
   {
     "id": "unsloth/Qwen3-14B-GGUF",
@@ -10013,7 +10210,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-14B-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-14B"
     },
-    "downloadRank": 60
+    "downloadRank": 62
   },
   {
     "id": "unsloth/Qwen3.5-122B-A10B-GGUF",
@@ -10209,7 +10406,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3.5-122B-A10B-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3.5-122B-A10B"
     },
-    "downloadRank": 61
+    "downloadRank": 63
   },
   {
     "id": "bartowski/Gryphe_Qwen4-35B-A3B-StyleTune-GGUF",
@@ -10377,7 +10574,7 @@
       "gguf": "https://huggingface.co/bartowski/Gryphe_Qwen4-35B-A3B-StyleTune-GGUF",
       "config": "https://huggingface.co/Gryphe/Qwen4-35B-A3B-StyleTune"
     },
-    "downloadRank": 62
+    "downloadRank": 64
   },
   {
     "id": "bartowski/Qwen2.5-32B-Instruct-GGUF",
@@ -10537,7 +10734,7 @@
       "gguf": "https://huggingface.co/bartowski/Qwen2.5-32B-Instruct-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen2.5-32B-Instruct"
     },
-    "downloadRank": 63
+    "downloadRank": 65
   },
   {
     "id": "bartowski/ukisai_Swift-Qwen4-35B-A3B-GGUF",
@@ -10705,7 +10902,7 @@
       "gguf": "https://huggingface.co/bartowski/ukisai_Swift-Qwen4-35B-A3B-GGUF",
       "config": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B"
     },
-    "downloadRank": 64
+    "downloadRank": 66
   },
   {
     "id": "unsloth/Qwen3-VL-235B-A22B-Instruct-1M-GGUF",
@@ -10915,7 +11112,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-VL-235B-A22B-Instruct-1M-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct"
     },
-    "downloadRank": 65
+    "downloadRank": 67
   },
   {
     "id": "unsloth/Nemotron-3-Nano-30B-A3B-GGUF",
@@ -11117,7 +11314,7 @@
       "gguf": "https://huggingface.co/unsloth/Nemotron-3-Nano-30B-A3B-GGUF",
       "config": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16"
     },
-    "downloadRank": 66
+    "downloadRank": 68
   },
   {
     "id": "unsloth/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF",
@@ -11277,7 +11474,7 @@
       "gguf": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF",
       "config": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"
     },
-    "downloadRank": 67
+    "downloadRank": 69
   },
   {
     "id": "unsloth/DeepSeek-V4-Flash-0731-GGUF",
@@ -11402,7 +11599,7 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-V4-Flash-0731-GGUF",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731"
     },
-    "downloadRank": 68
+    "downloadRank": 70
   },
   {
     "id": "unsloth/DeepSeek-R1-0528-Qwen3-8B-GGUF",
@@ -11618,7 +11815,7 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-R1-0528-Qwen3-8B-GGUF",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B"
     },
-    "downloadRank": 69
+    "downloadRank": 71
   },
   {
     "id": "bartowski/Qwen2.5-14B-Instruct-GGUF",
@@ -11764,7 +11961,7 @@
       "gguf": "https://huggingface.co/bartowski/Qwen2.5-14B-Instruct-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen2.5-14B-Instruct"
     },
-    "downloadRank": 70
+    "downloadRank": 72
   },
   {
     "id": "unsloth/DeepSeek-V3.1-Terminus-GGUF",
@@ -11980,7 +12177,7 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-V3.1-Terminus-GGUF",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus"
     },
-    "downloadRank": 71
+    "downloadRank": 73
   },
   {
     "id": "bartowski/GLM-5.3-Flash-BF16-GGUF",
@@ -12169,7 +12366,7 @@
       "gguf": "https://huggingface.co/bartowski/GLM-5.3-Flash-BF16-GGUF",
       "config": "https://huggingface.co/zai-org/GLM-5.3-Flash-BF16"
     },
-    "downloadRank": 72
+    "downloadRank": 74
   },
   {
     "id": "unsloth/Qwen3-235B-A22B-GGUF",
@@ -12343,7 +12540,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-235B-A22B-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-235B-A22B"
     },
-    "downloadRank": 73
+    "downloadRank": 75
   },
   {
     "id": "bartowski/Qwen2.5-0.5B-Instruct-GGUF",
@@ -12490,7 +12687,7 @@
       "gguf": "https://huggingface.co/bartowski/Qwen2.5-0.5B-Instruct-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct"
     },
-    "downloadRank": 74
+    "downloadRank": 76
   },
   {
     "id": "unsloth/Qwen3-Next-80B-A3B-Thinking-GGUF",
@@ -12707,7 +12904,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-Next-80B-A3B-Thinking-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Thinking"
     },
-    "downloadRank": 75
+    "downloadRank": 77
   },
   {
     "id": "unsloth/gemma-3-1b-it-GGUF",
@@ -12924,7 +13121,7 @@
       "gguf": "https://huggingface.co/unsloth/gemma-3-1b-it-GGUF",
       "config": "https://huggingface.co/unsloth/gemma-3-1b-it-GGUF"
     },
-    "downloadRank": 76
+    "downloadRank": 78
   },
   {
     "id": "bartowski/Qwen2.5-1.5B-Instruct-GGUF",
@@ -13071,7 +13268,7 @@
       "gguf": "https://huggingface.co/bartowski/Qwen2.5-1.5B-Instruct-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct"
     },
-    "downloadRank": 77
+    "downloadRank": 79
   },
   {
     "id": "unsloth/DeepSeek-R1-Distill-Llama-8B-GGUF",
@@ -13294,7 +13491,7 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Llama-8B-GGUF",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B"
     },
-    "downloadRank": 78
+    "downloadRank": 80
   },
   {
     "id": "unsloth/GLM-4.6V-GGUF",
@@ -13511,7 +13708,7 @@
       "gguf": "https://huggingface.co/unsloth/GLM-4.6V-GGUF",
       "config": "https://huggingface.co/zai-org/GLM-4.6V"
     },
-    "downloadRank": 79
+    "downloadRank": 81
   },
   {
     "id": "unsloth/Qwen3-32B-GGUF",
@@ -13727,7 +13924,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-32B-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-32B"
     },
-    "downloadRank": 80
+    "downloadRank": 82
   },
   {
     "id": "bartowski/Qwen2.5-3B-Instruct-GGUF",
@@ -13874,7 +14071,7 @@
       "gguf": "https://huggingface.co/bartowski/Qwen2.5-3B-Instruct-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct"
     },
-    "downloadRank": 81
+    "downloadRank": 83
   },
   {
     "id": "unsloth/Devstral-2-123B-Instruct-2512-GGUF",
@@ -14090,7 +14287,7 @@
       "gguf": "https://huggingface.co/unsloth/Devstral-2-123B-Instruct-2512-GGUF",
       "config": "https://huggingface.co/mistralai/Devstral-2-123B-Instruct-2512"
     },
-    "downloadRank": 82
+    "downloadRank": 84
   },
   {
     "id": "unsloth/Qwen3-235B-A22B-Thinking-2507-GGUF",
@@ -14272,7 +14469,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-235B-A22B-Thinking-2507-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507"
     },
-    "downloadRank": 83
+    "downloadRank": 85
   },
   {
     "id": "bartowski/nokeepai_Qwen4-35B-A3B-Unbound-GGUF",
@@ -14440,7 +14637,7 @@
       "gguf": "https://huggingface.co/bartowski/nokeepai_Qwen4-35B-A3B-Unbound-GGUF",
       "config": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound"
     },
-    "downloadRank": 84
+    "downloadRank": 86
   },
   {
     "id": "bartowski/Nemotron-Labs-Cascade-3-30B-A3B-GGUF",
@@ -14463,7 +14660,7 @@
     "createdAt": "2026-12-21T15:43:06.000Z",
     "firstSeen": "2026-12-25",
     "downloads": 88660,
-    "likes": 8,
+    "likes": 9,
     "weightsEstimated": false,
     "arch": {
       "layers": 52,
@@ -14586,7 +14783,7 @@
       "gguf": "https://huggingface.co/bartowski/Nemotron-Labs-Cascade-3-30B-A3B-GGUF",
       "config": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
     },
-    "downloadRank": 85
+    "downloadRank": 87
   },
   {
     "id": "unsloth/NVIDIA-Nemotron-3-Nano-4B-GGUF",
@@ -14610,7 +14807,7 @@
     "createdAt": "2026-03-16T13:59:13.000Z",
     "firstSeen": "2026-10-25",
     "downloads": 88293,
-    "likes": 89,
+    "likes": 90,
     "weightsEstimated": false,
     "arch": {
       "layers": 42,
@@ -14782,7 +14979,7 @@
       "gguf": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3-Nano-4B-GGUF",
       "config": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16"
     },
-    "downloadRank": 86
+    "downloadRank": 88
   },
   {
     "id": "bartowski/Mistral-Nemo-Instruct-2407-GGUF",
@@ -14928,7 +15125,7 @@
       "gguf": "https://huggingface.co/bartowski/Mistral-Nemo-Instruct-2407-GGUF",
       "config": "https://huggingface.co/mistralai/Mistral-Nemo-Instruct-2407"
     },
-    "downloadRank": 87
+    "downloadRank": 89
   },
   {
     "id": "unsloth/Llama-4-Maverick-17B-128E-Instruct-GGUF",
@@ -15145,7 +15342,7 @@
       "gguf": "https://huggingface.co/unsloth/Llama-4-Maverick-17B-128E-Instruct-GGUF",
       "config": "https://huggingface.co/unsloth/Llama-4-Maverick-17B-128E-Instruct-GGUF"
     },
-    "downloadRank": 88
+    "downloadRank": 90
   },
   {
     "id": "unsloth/Qwen3-VL-30B-A3B-Instruct-GGUF",
@@ -15362,7 +15559,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-VL-30B-A3B-Instruct-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-VL-30B-A3B-Instruct"
     },
-    "downloadRank": 89
+    "downloadRank": 91
   },
   {
     "id": "unsloth/medgemma-4b-it-GGUF",
@@ -15580,7 +15777,7 @@
       "gguf": "https://huggingface.co/unsloth/medgemma-4b-it-GGUF",
       "config": "https://huggingface.co/unsloth/medgemma-4b-it-GGUF"
     },
-    "downloadRank": 90
+    "downloadRank": 92
   },
   {
     "id": "unsloth/Qwen3-VL-235B-A22B-Thinking-1M-GGUF",
@@ -15763,7 +15960,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-VL-235B-A22B-Thinking-1M-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Thinking"
     },
-    "downloadRank": 91
+    "downloadRank": 93
   },
   {
     "id": "unsloth/Llama-4-Scout-17B-16E-Instruct-GGUF",
@@ -15980,7 +16177,7 @@
       "gguf": "https://huggingface.co/unsloth/Llama-4-Scout-17B-16E-Instruct-GGUF",
       "config": "https://huggingface.co/unsloth/Llama-4-Scout-17B-16E-Instruct-GGUF"
     },
-    "downloadRank": 92
+    "downloadRank": 94
   },
   {
     "id": "unsloth/Llama-3.2-1B-Instruct-GGUF",
@@ -16204,7 +16401,7 @@
       "gguf": "https://huggingface.co/unsloth/Llama-3.2-1B-Instruct-GGUF",
       "config": "https://huggingface.co/unsloth/Llama-3.2-1B-Instruct-GGUF"
     },
-    "downloadRank": 93
+    "downloadRank": 95
   },
   {
     "id": "unsloth/gemma-3-27b-it-GGUF",
@@ -16421,7 +16618,7 @@
       "gguf": "https://huggingface.co/unsloth/gemma-3-27b-it-GGUF",
       "config": "https://huggingface.co/unsloth/gemma-3-27b-it-GGUF"
     },
-    "downloadRank": 94
+    "downloadRank": 96
   },
   {
     "id": "unsloth/granite-4.0-h-small-GGUF",
@@ -16637,7 +16834,7 @@
       "gguf": "https://huggingface.co/unsloth/granite-4.0-h-small-GGUF",
       "config": "https://huggingface.co/ibm-granite/granite-4.0-h-small"
     },
-    "downloadRank": 95
+    "downloadRank": 97
   },
   {
     "id": "unsloth/Ministral-3-8B-Instruct-2512-GGUF",
@@ -16854,7 +17051,7 @@
       "gguf": "https://huggingface.co/unsloth/Ministral-3-8B-Instruct-2512-GGUF",
       "config": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512"
     },
-    "downloadRank": 96
+    "downloadRank": 98
   },
   {
     "id": "unsloth/Qwen3-Coder-480B-A35B-Instruct-1M-GGUF",
@@ -17056,7 +17253,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-Coder-480B-A35B-Instruct-1M-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct"
     },
-    "downloadRank": 97
+    "downloadRank": 99
   },
   {
     "id": "unsloth/NVIDIA-Nemotron-3-Nano-Omni-30B-A3B-Reasoning-GGUF",
@@ -17232,7 +17429,7 @@
       "gguf": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3-Nano-Omni-30B-A3B-Reasoning-GGUF",
       "config": "https://huggingface.co/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16"
     },
-    "downloadRank": 98
+    "downloadRank": 100
   },
   {
     "id": "unsloth/GLM-4.6-GGUF",
@@ -17448,7 +17645,7 @@
       "gguf": "https://huggingface.co/unsloth/GLM-4.6-GGUF",
       "config": "https://huggingface.co/zai-org/GLM-4.6"
     },
-    "downloadRank": 99
+    "downloadRank": 101
   },
   {
     "id": "unsloth/Ministral-3-14B-Instruct-2512-GGUF",
@@ -17665,7 +17862,7 @@
       "gguf": "https://huggingface.co/unsloth/Ministral-3-14B-Instruct-2512-GGUF",
       "config": "https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512"
     },
-    "downloadRank": 100
+    "downloadRank": 102
   },
   {
     "id": "unsloth/Ministral-3-3B-Instruct-2512-GGUF",
@@ -17883,7 +18080,7 @@
       "gguf": "https://huggingface.co/unsloth/Ministral-3-3B-Instruct-2512-GGUF",
       "config": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512"
     },
-    "downloadRank": 101
+    "downloadRank": 103
   },
   {
     "id": "unsloth/DeepSeek-V3-0324-GGUF-UD",
@@ -18043,7 +18240,7 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-V3-0324-GGUF-UD",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-V3-0324"
     },
-    "downloadRank": 102
+    "downloadRank": 104
   },
   {
     "id": "unsloth/Llama-3.2-3B-Instruct-GGUF",
@@ -18267,7 +18464,7 @@
       "gguf": "https://huggingface.co/unsloth/Llama-3.2-3B-Instruct-GGUF",
       "config": "https://huggingface.co/unsloth/Llama-3.2-3B-Instruct-GGUF"
     },
-    "downloadRank": 103
+    "downloadRank": 105
   },
   {
     "id": "unsloth/DeepSeek-V3.1-GGUF",
@@ -18483,7 +18680,7 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-V3.1-GGUF",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-V3.1"
     },
-    "downloadRank": 104
+    "downloadRank": 106
   },
   {
     "id": "unsloth/GLM-4.6V-Flash-GGUF",
@@ -18700,7 +18897,7 @@
       "gguf": "https://huggingface.co/unsloth/GLM-4.6V-Flash-GGUF",
       "config": "https://huggingface.co/zai-org/GLM-4.6V-Flash"
     },
-    "downloadRank": 105
+    "downloadRank": 107
   },
   {
     "id": "unsloth/DeepSeek-R1-Distill-Llama-70B-GGUF",
@@ -18923,7 +19120,7 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Llama-70B-GGUF",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-70B"
     },
-    "downloadRank": 106
+    "downloadRank": 108
   },
   {
     "id": "unsloth/DeepSeek-R1-0528-GGUF",
@@ -19139,7 +19336,7 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-R1-0528-GGUF",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-R1-0528"
     },
-    "downloadRank": 107
+    "downloadRank": 109
   },
   {
     "id": "unsloth/GLM-4-32B-0414-GGUF",
@@ -19355,7 +19552,7 @@
       "gguf": "https://huggingface.co/unsloth/GLM-4-32B-0414-GGUF",
       "config": "https://huggingface.co/unsloth/GLM-4-32B-0414-GGUF"
     },
-    "downloadRank": 108
+    "downloadRank": 110
   },
   {
     "id": "unsloth/Qwen3-VL-32B-Instruct-1M-GGUF",
@@ -19572,7 +19769,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-VL-32B-Instruct-1M-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-VL-32B-Instruct"
     },
-    "downloadRank": 109
+    "downloadRank": 111
   },
   {
     "id": "unsloth/Llama-3.3-70B-Instruct-GGUF",
@@ -19795,7 +19992,7 @@
       "gguf": "https://huggingface.co/unsloth/Llama-3.3-70B-Instruct-GGUF",
       "config": "https://huggingface.co/unsloth/Llama-3.3-70B-Instruct-GGUF"
     },
-    "downloadRank": 110
+    "downloadRank": 112
   },
   {
     "id": "unsloth/GLM-4.7-GGUF",
@@ -20011,7 +20208,7 @@
       "gguf": "https://huggingface.co/unsloth/GLM-4.7-GGUF",
       "config": "https://huggingface.co/zai-org/GLM-4.7"
     },
-    "downloadRank": 111
+    "downloadRank": 113
   },
   {
     "id": "unsloth/DeepSeek-R1-Distill-Qwen-32B-GGUF",
@@ -20108,7 +20305,7 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-R1-Distill-Qwen-32B-GGUF",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B"
     },
-    "downloadRank": 112
+    "downloadRank": 114
   },
   {
     "id": "unsloth/Mistral-Small-4-119B-2603-GGUF",
@@ -20304,7 +20501,7 @@
       "gguf": "https://huggingface.co/unsloth/Mistral-Small-4-119B-2603-GGUF",
       "config": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603"
     },
-    "downloadRank": 113
+    "downloadRank": 115
   },
   {
     "id": "unsloth/MiniMax-M3.1-Flash-GGUF",
@@ -20328,7 +20525,7 @@
     "createdAt": "2026-10-23T04:20:27.000Z",
     "firstSeen": "2026-10-28",
     "downloads": 47555,
-    "likes": 72,
+    "likes": 73,
     "weightsEstimated": false,
     "arch": {
       "layers": 60,
@@ -20402,7 +20599,7 @@
       "gguf": "https://huggingface.co/unsloth/MiniMax-M3.1-Flash-GGUF",
       "config": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
     },
-    "downloadRank": 114
+    "downloadRank": 116
   },
   {
     "id": "unsloth/Qwen3-VL-2B-Thinking-GGUF",
@@ -20621,7 +20818,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-VL-2B-Thinking-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-VL-2B-Thinking"
     },
-    "downloadRank": 115
+    "downloadRank": 117
   },
   {
     "id": "unsloth/Qwen3.5-397B-A17B-GGUF",
@@ -20845,7 +21042,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3.5-397B-A17B-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3.5-397B-A17B"
     },
-    "downloadRank": 116
+    "downloadRank": 118
   },
   {
     "id": "unsloth/LFM2.5-1.2B-Instruct-GGUF",
@@ -21020,7 +21217,7 @@
       "gguf": "https://huggingface.co/unsloth/LFM2.5-1.2B-Instruct-GGUF",
       "config": "https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct"
     },
-    "downloadRank": 117
+    "downloadRank": 119
   },
   {
     "id": "unsloth/LFM2.5-VL-3B-GGUF",
@@ -21210,7 +21407,7 @@
       "gguf": "https://huggingface.co/unsloth/LFM2.5-VL-3B-GGUF",
       "config": "https://huggingface.co/LiquidAI/LFM2.5-VL-3B"
     },
-    "downloadRank": 118
+    "downloadRank": 120
   },
   {
     "id": "unsloth/LFM2.5-8B-A1B-GGUF",
@@ -21398,7 +21595,7 @@
       "gguf": "https://huggingface.co/unsloth/LFM2.5-8B-A1B-GGUF",
       "config": "https://huggingface.co/LiquidAI/LFM2.5-8B-A1B"
     },
-    "downloadRank": 119
+    "downloadRank": 121
   },
   {
     "id": "unsloth/Qwen2.5-Coder-7B-Instruct-GGUF",
@@ -21495,7 +21692,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen2.5-Coder-7B-Instruct-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct"
     },
-    "downloadRank": 120
+    "downloadRank": 122
   },
   {
     "id": "unsloth/Apertus-70B-Instruct-2509-GGUF",
@@ -21711,7 +21908,7 @@
       "gguf": "https://huggingface.co/unsloth/Apertus-70B-Instruct-2509-GGUF",
       "config": "https://huggingface.co/swiss-ai/Apertus-70B-Instruct-2509"
     },
-    "downloadRank": 121
+    "downloadRank": 123
   },
   {
     "id": "unsloth/GLM-4.7-Flash-REAP-23B-A3B-GGUF",
@@ -21927,7 +22124,7 @@
       "gguf": "https://huggingface.co/unsloth/GLM-4.7-Flash-REAP-23B-A3B-GGUF",
       "config": "https://huggingface.co/cerebras/GLM-4.7-Flash-REAP-23B-A3B"
     },
-    "downloadRank": 122
+    "downloadRank": 124
   },
   {
     "id": "unsloth/Qwen3-30B-A3B-Thinking-2507-GGUF",
@@ -22144,7 +22341,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-30B-A3B-Thinking-2507-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-30B-A3B-Thinking-2507"
     },
-    "downloadRank": 123
+    "downloadRank": 125
   },
   {
     "id": "unsloth/Qwen3-4B-Thinking-2507-GGUF",
@@ -22361,7 +22558,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-4B-Thinking-2507-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507"
     },
-    "downloadRank": 124
+    "downloadRank": 126
   },
   {
     "id": "unsloth/Ministral-3-8B-Reasoning-2512-GGUF",
@@ -22579,7 +22776,7 @@
       "gguf": "https://huggingface.co/unsloth/Ministral-3-8B-Reasoning-2512-GGUF",
       "config": "https://huggingface.co/mistralai/Ministral-3-8B-Reasoning-2512"
     },
-    "downloadRank": 125
+    "downloadRank": 127
   },
   {
     "id": "unsloth/Apertus-8B-Instruct-2509-GGUF",
@@ -22795,7 +22992,7 @@
       "gguf": "https://huggingface.co/unsloth/Apertus-8B-Instruct-2509-GGUF",
       "config": "https://huggingface.co/swiss-ai/Apertus-8B-Instruct-2509"
     },
-    "downloadRank": 126
+    "downloadRank": 128
   },
   {
     "id": "unsloth/DeepSeek-V3.2-GGUF",
@@ -23011,7 +23208,7 @@
       "gguf": "https://huggingface.co/unsloth/DeepSeek-V3.2-GGUF",
       "config": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2"
     },
-    "downloadRank": 127
+    "downloadRank": 129
   },
   {
     "id": "unsloth/granite-4.1-30b-GGUF",
@@ -23206,7 +23403,7 @@
       "gguf": "https://huggingface.co/unsloth/granite-4.1-30b-GGUF",
       "config": "https://huggingface.co/ibm-granite/granite-4.1-30b"
     },
-    "downloadRank": 128
+    "downloadRank": 130
   },
   {
     "id": "unsloth/Ministral-3-14B-Reasoning-2512-GGUF",
@@ -23424,7 +23621,7 @@
       "gguf": "https://huggingface.co/unsloth/Ministral-3-14B-Reasoning-2512-GGUF",
       "config": "https://huggingface.co/mistralai/Ministral-3-14B-Reasoning-2512"
     },
-    "downloadRank": 129
+    "downloadRank": 131
   },
   {
     "id": "unsloth/NVIDIA-Nemotron-3-Super-120B-A12B-GGUF",
@@ -23619,7 +23816,7 @@
       "gguf": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3-Super-120B-A12B-GGUF",
       "config": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16"
     },
-    "downloadRank": 130
+    "downloadRank": 132
   },
   {
     "id": "unsloth/Llama-3.1-8B-Instruct-GGUF",
@@ -23828,7 +24025,7 @@
       "gguf": "https://huggingface.co/unsloth/Llama-3.1-8B-Instruct-GGUF",
       "config": "https://huggingface.co/unsloth/Llama-3.1-8B-Instruct-GGUF"
     },
-    "downloadRank": 131
+    "downloadRank": 133
   },
   {
     "id": "unsloth/GLM-4-9B-0414-GGUF",
@@ -24044,7 +24241,7 @@
       "gguf": "https://huggingface.co/unsloth/GLM-4-9B-0414-GGUF",
       "config": "https://huggingface.co/THUDM/GLM-4-9B-0414"
     },
-    "downloadRank": 132
+    "downloadRank": 134
   },
   {
     "id": "unsloth/Mistral-Medium-3.5-128B-GGUF",
@@ -24247,7 +24444,7 @@
       "gguf": "https://huggingface.co/unsloth/Mistral-Medium-3.5-128B-GGUF",
       "config": "https://huggingface.co/mistralai/Mistral-Medium-3.5-128B"
     },
-    "downloadRank": 133
+    "downloadRank": 135
   },
   {
     "id": "unsloth/granite-4.0-h-tiny-GGUF",
@@ -24463,7 +24660,7 @@
       "gguf": "https://huggingface.co/unsloth/granite-4.0-h-tiny-GGUF",
       "config": "https://huggingface.co/ibm-granite/granite-4.0-h-tiny"
     },
-    "downloadRank": 134
+    "downloadRank": 136
   },
   {
     "id": "unsloth/Qwen2.5-Coder-14B-Instruct-128K-GGUF",
@@ -24560,7 +24757,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen2.5-Coder-14B-Instruct-128K-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct"
     },
-    "downloadRank": 135
+    "downloadRank": 137
   },
   {
     "id": "unsloth/Qwen2.5-Coder-32B-Instruct-128K-GGUF",
@@ -24650,7 +24847,7 @@
       "gguf": "https://huggingface.co/unsloth/Qwen2.5-Coder-32B-Instruct-128K-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct"
     },
-    "downloadRank": 136
+    "downloadRank": 138
   },
   {
     "id": "unsloth/gpt-oss-safeguard-120b-GGUF",
@@ -24761,7 +24958,7 @@
       "gguf": "https://huggingface.co/unsloth/gpt-oss-safeguard-120b-GGUF",
       "config": "https://huggingface.co/openai/gpt-oss-safeguard-120b"
     },
-    "downloadRank": 137
+    "downloadRank": 139
   },
   {
     "id": "unsloth/Ministral-3-3B-Reasoning-2512-GGUF",
@@ -24980,7 +25177,7 @@
       "gguf": "https://huggingface.co/unsloth/Ministral-3-3B-Reasoning-2512-GGUF",
       "config": "https://huggingface.co/mistralai/Ministral-3-3B-Reasoning-2512"
     },
-    "downloadRank": 138
+    "downloadRank": 140
   },
   {
     "id": "unsloth/Qwen3-VL-8B-Thinking-GGUF",
@@ -25198,6 +25395,6 @@
       "gguf": "https://huggingface.co/unsloth/Qwen3-VL-8B-Thinking-GGUF",
       "config": "https://huggingface.co/Qwen/Qwen3-VL-8B-Thinking"
     },
-    "downloadRank": 139
+    "downloadRank": 141
   }
 ]
