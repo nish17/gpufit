@@ -21,7 +21,7 @@
     "createdAt": "2026-12-03T04:11:31.000Z",
     "firstSeen": "2026-12-04",
     "downloads": 45416287,
-    "likes": 4859,
+    "likes": 4887,
     "weightsEstimated": false,
     "arch": {
       "layers": 40,
@@ -749,7 +749,7 @@
     "createdAt": "2026-02-28T14:04:29.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 4030493,
-    "likes": 1246,
+    "likes": 1247,
     "weightsEstimated": false,
     "arch": {
       "layers": 32,
@@ -1239,7 +1239,7 @@
     "createdAt": "2026-03-02T05:46:32.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 2538937,
-    "likes": 689,
+    "likes": 690,
     "weightsEstimated": false,
     "arch": {
       "layers": 32,
@@ -1435,7 +1435,7 @@
     "createdAt": "2026-05-29T11:25:59.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 2470494,
-    "likes": 1020,
+    "likes": 1021,
     "weightsEstimated": false,
     "arch": {
       "layers": 48,
@@ -2008,7 +2008,7 @@
     "createdAt": "2026-12-14T13:00:05.000Z",
     "firstSeen": "2026-12-17",
     "downloads": 2163070,
-    "likes": 746,
+    "likes": 760,
     "weightsEstimated": false,
     "arch": {
       "layers": 40,
@@ -2247,7 +2247,7 @@
     "createdAt": "2026-02-28T14:04:40.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 1544713,
-    "likes": 213,
+    "likes": 215,
     "weightsEstimated": false,
     "arch": {
       "layers": 24,
@@ -2442,7 +2442,7 @@
     "createdAt": "2025-07-31T10:27:38.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 1491429,
-    "likes": 1239,
+    "likes": 1241,
     "weightsEstimated": false,
     "arch": {
       "layers": 48,
@@ -3447,7 +3447,7 @@
     "createdAt": "2026-10-19T09:49:37.000Z",
     "firstSeen": "2026-11-20",
     "downloads": 1114959,
-    "likes": 351,
+    "likes": 352,
     "weightsEstimated": false,
     "arch": {
       "layers": 36,
@@ -6239,7 +6239,7 @@
     "createdAt": "2026-02-24T14:50:03.000Z",
     "firstSeen": "2026-10-17",
     "downloads": 412219,
-    "likes": 510,
+    "likes": 511,
     "weightsEstimated": false,
     "arch": {
       "layers": 64,
@@ -13808,7 +13808,7 @@
     "createdAt": "2026-12-21T15:43:06.000Z",
     "firstSeen": "2026-12-25",
     "downloads": 100176,
-    "likes": 10,
+    "likes": 12,
     "weightsEstimated": false,
     "arch": {
       "layers": 52,
