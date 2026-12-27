@@ -1,12 +1,11 @@
 {
-  "generatedAt": "2026-12-27T13:32:07.785713+00:00",
-  "modelCount": 141,
-  "withRealQuants": 139,
+  "generatedAt": "2026-12-27T22:31:11.403609+00:00",
+  "modelCount": 142,
+  "withRealQuants": 140,
   "attempts": 380,
-  "candidateCount": 513,
+  "candidateCount": 510,
   "newRepoIds": [
-    "lmstudio-community/Qwen2.5-Coder-14B-Instruct-GGUF",
-    "unsloth/granite-4.0-h-tiny-GGUF"
+    "jialinyyzz/humanizer"
   ],
   "errorCount": 0,
   "errors": [],
