@@ -1,10 +1,12 @@
 {
-  "generatedAt": "2026-12-28T06:52:14.463964+00:00",
-  "modelCount": 142,
-  "withRealQuants": 140,
+  "generatedAt": "2026-12-28T22:41:53.189623+00:00",
+  "modelCount": 139,
+  "withRealQuants": 137,
   "attempts": 380,
-  "candidateCount": 518,
-  "newRepoIds": [],
+  "candidateCount": 503,
+  "newRepoIds": [
+    "ego-ai/Gemma-4-31B-Persona-Voice-GGUF"
+  ],
   "errorCount": 0,
   "errors": [],
   "hfTokenUsed": false,
