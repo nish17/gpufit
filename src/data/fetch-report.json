@@ -1,11 +1,13 @@
 {
-  "generatedAt": "2026-12-28T22:41:53.189623+00:00",
-  "modelCount": 139,
-  "withRealQuants": 137,
+  "generatedAt": "2026-12-29T07:22:24.134728+00:00",
+  "modelCount": 142,
+  "withRealQuants": 140,
   "attempts": 380,
-  "candidateCount": 503,
+  "candidateCount": 510,
   "newRepoIds": [
-    "ego-ai/Gemma-4-31B-Persona-Voice-GGUF"
+    "empero-ai/Qwen3.8-9B-Distill-GGUF",
+    "empero-ai/Qwen3.8-2B-Distill-GGUF",
+    "empero-ai/Qwen3.8-35B-A3B-Distill-GGUF"
   ],
   "errorCount": 0,
   "errors": [],
