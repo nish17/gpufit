@@ -1,10 +1,17 @@
 {
-  "generatedAt": "2026-12-30T06:48:08.772881+00:00",
-  "modelCount": 136,
-  "withRealQuants": 134,
+  "generatedAt": "2026-12-30T23:53:00.200561+00:00",
+  "modelCount": 137,
+  "withRealQuants": 135,
   "attempts": 380,
-  "candidateCount": 507,
-  "newRepoIds": [],
+  "candidateCount": 513,
+  "newRepoIds": [
+    "empero-ai/Qwen3.8-4B-Distill-GGUF",
+    "empero-ai/Qwen3.8-9B-Distill-GGUF",
+    "unsloth/Qwen3-VL-32B-Instruct-GGUF",
+    "unsloth/Qwen3-VL-32B-Thinking-GGUF",
+    "unsloth/granite-4.0-h-tiny-GGUF",
+    "unsloth/MiniMax-M2.1-GGUF"
+  ],
   "errorCount": 0,
   "errors": [],
   "hfTokenUsed": false,
