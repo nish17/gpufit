@@ -1,14 +1,10 @@
 {
-  "generatedAt": "2026-12-29T20:12:13.275410+00:00",
-  "modelCount": 141,
-  "withRealQuants": 139,
+  "generatedAt": "2026-12-30T06:48:08.772881+00:00",
+  "modelCount": 136,
+  "withRealQuants": 134,
   "attempts": 380,
-  "candidateCount": 511,
-  "newRepoIds": [
-    "jialinyyzz/humanizer",
-    "unsloth/Qwen3-235B-A22B-Instruct-2507-GGUF",
-    "unsloth/phi-4-GGUF"
-  ],
+  "candidateCount": 507,
+  "newRepoIds": [],
   "errorCount": 0,
   "errors": [],
   "hfTokenUsed": false,
