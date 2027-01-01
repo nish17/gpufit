@@ -1,12 +1,14 @@
 {
-  "generatedAt": "2027-01-01T07:09:13.585647+00:00",
-  "modelCount": 140,
-  "withRealQuants": 138,
+  "generatedAt": "2027-01-01T20:05:15.764338+00:00",
+  "modelCount": 139,
+  "withRealQuants": 137,
   "attempts": 380,
-  "candidateCount": 511,
+  "candidateCount": 494,
   "newRepoIds": [
-    "empero-ai/Qwen3.8-35B-A3B-Distill-GGUF",
-    "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
+    "unsloth/Qwen3-235B-A22B-128K-GGUF",
+    "unsloth/Qwen3-Coder-480B-A35B-Instruct-GGUF",
+    "unsloth/gpt-oss-safeguard-120b-GGUF",
+    "unsloth/Magistral-Small-2509-GGUF"
   ],
   "errorCount": 0,
   "errors": [],
