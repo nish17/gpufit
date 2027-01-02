@@ -1,14 +1,13 @@
 {
-  "generatedAt": "2027-01-01T20:05:15.764338+00:00",
-  "modelCount": 139,
-  "withRealQuants": 137,
+  "generatedAt": "2027-01-02T06:33:32.675660+00:00",
+  "modelCount": 142,
+  "withRealQuants": 140,
   "attempts": 380,
-  "candidateCount": 494,
+  "candidateCount": 508,
   "newRepoIds": [
-    "unsloth/Qwen3-235B-A22B-128K-GGUF",
-    "unsloth/Qwen3-Coder-480B-A35B-Instruct-GGUF",
-    "unsloth/gpt-oss-safeguard-120b-GGUF",
-    "unsloth/Magistral-Small-2509-GGUF"
+    "empero-ai/Qwen3.8-9B-Distill-GGUF",
+    "empero-ai/Qwen3.8-2B-Distill-GGUF",
+    "empero-ai/Qwen3.8-35B-A3B-Distill-GGUF"
   ],
   "errorCount": 0,
   "errors": [],
